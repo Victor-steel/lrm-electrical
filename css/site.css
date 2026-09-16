@@ -531,6 +531,13 @@ input, textarea { caret-color: var(--live-bright); }
   max-width: 46ch;
   font-size: 1.08rem;
 }
+.section__lede a {
+  color: var(--live-ink);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.section__lede a:hover,
+.section__lede a:focus-visible { color: var(--ink); }
 
 .note {
   margin: 1rem 0 0;
