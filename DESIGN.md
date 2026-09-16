@@ -7,7 +7,7 @@ Client preview for Lewis Mitchinson. Logo-led. Not Skies Electrical.
 
 ## Subject
 
-Independent electrician in Carlisle. The page’s job is to get a call or a free-quote email. Audience: homeowners and small commercial clients across Cumbria and South West Scotland.
+Independent domestic electrician in Carlisle. The page’s job is to get a call or a free-quote email. Audience: homeowners across Cumbria and South West Scotland.
 
 ## Brand facts (lock these)
 
@@ -25,7 +25,7 @@ Independent electrician in Carlisle. The page’s job is to get a call or a free
 | Experience | 5+ years |
 | Call outs | Yes |
 | Free quotes | Yes |
-| Services | Domestic Electrical; Commercial Electrical; Rewires; Consumer Unit Upgrades; Inspection & Testing; EV Charger Installation; Fault Finding & Repairs; Smoke & Heat Alarms |
+| Services | Domestic Electrical; Rewires; Consumer Unit Upgrades; Inspection & Testing; EV Charger Installation; Fault Finding & Repairs; Smoke & Heat Alarms |
 
 Visible brand copy spells **Electrical** correctly. The email domain stays as supplied (`electrcial`) until Lewis confirms a live mailbox.
 

@@ -41,10 +41,17 @@
   }
 
   const needField = document.getElementById("q-need");
+  const selectionNotice = document.getElementById("quote-selection");
   document.querySelectorAll("[data-need]").forEach((el) => {
     el.addEventListener("click", () => {
       const need = el.getAttribute("data-need");
-      if (need && needField) needField.value = need;
+      if (need && needField) {
+        needField.value = need;
+        if (selectionNotice) {
+          selectionNotice.textContent = "Selected service: " + need.split(" — ")[0];
+          selectionNotice.hidden = false;
+        }
+      }
     });
   });
 
@@ -62,7 +69,7 @@
       "",
       "Name: " + name,
       "Phone: " + phone,
-      "Email: " + email,
+      ...(email ? ["Email: " + email] : []),
       "",
       "What I need:",
       need

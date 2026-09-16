@@ -12,7 +12,7 @@ static HTML/CSS — same shape as other Flow Forge trade previews. Inferred from
 
 ## Users
 
-Homeowners and small commercial clients in Carlisle, Cumbria and South West Scotland who need electrical work done and want a clear quote before anyone starts.
+Homeowners in Carlisle, Cumbria and South West Scotland who need domestic electrical work and want a clear quote before anyone starts.
 
 ## Product Purpose
 
@@ -24,11 +24,11 @@ Lewis is the electrician — not a call centre. LRM Electrical Solutions is a so
 
 ## Operating Context
 
-Jobs are quoted, then carried out on site. Domestic work (sockets, lighting, boards, EV chargers, alarms, rewires, testing) sits alongside commercial installations. Certificates are issued when the work needs them. Contact is phone, WhatsApp, or email.
+Jobs are quoted, then carried out on site. Domestic work includes sockets, switches, indoor and outdoor lighting, consumer units, EV chargers, alarms, rewires, testing and fault repairs. Certificates are issued when the work needs them. Contact is phone, WhatsApp, or email.
 
 ## Capabilities and Constraints
 
-- Instant quote form: Name, Phone, Email, What do you need? The form is the enquiry intake (`data-enquiry="quote"`). Mock submit via `mailto:` until a live form backend is connected.
+- Instant quote form: Name, Phone, optional Email, What do you need? The form is the enquiry intake (`data-enquiry="quote"`). Mock submit via `mailto:` until a live form backend is connected; the generic WhatsApp link remains an alternative route.
 - Call and WhatsApp use `+447526371410`.
 - Email mailbox spelling is the supplied `Info@lrm-electrcial-solutions.co.uk` until Lewis confirms a live domain.
 - Undecided / not supplied: trading hours, insurance wording, company number, Instagram/Facebook, emergency/24-7 claim, real job photos, live Google reviews.
@@ -46,7 +46,7 @@ Jobs are quoted, then carried out on site. Domestic work (sockets, lighting, boa
 ## Evidence on Hand
 
 - Logo files in `assets/`
-- Locked contacts and service list: Domestic Electrical; Commercial Electrical; Rewires; Consumer Unit Upgrades; Inspection & Testing; EV Charger Installation; Fault Finding & Repairs; Smoke & Heat Alarms.
+- Current service focus: Domestic Electrical; Rewires; Consumer Unit Upgrades; Inspection & Testing; EV Charger Installation; Fault Finding & Repairs; Smoke & Heat Alarms.
 - No real job photos, testimonials, or Google review widgets yet — do not fabricate names, star ratings, or certificates. Preview photography must be labelled as stand-in.
 
 ## Product Principles
@@ -55,7 +55,7 @@ Jobs are quoted, then carried out on site. Domestic work (sockets, lighting, boa
 2. Do not invent trust. Label placeholders. Keep locked facts exact.
 3. Lewis is the contact, not a brand voice with no person behind it.
 4. The circuit motif explains structure; it is not wallpaper.
-5. Domestic and commercial both belong on the same page.
+5. Keep the service journey focused on domestic work around the home.
 
 ## Accessibility & Inclusion
 
