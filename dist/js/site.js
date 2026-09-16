@@ -42,6 +42,14 @@
 
   const needField = document.getElementById("q-need");
   const selectionNotice = document.getElementById("quote-selection");
+  const defaultNeed = document.querySelector("form.form")?.getAttribute("data-default-need");
+  if (defaultNeed && needField && !needField.value) {
+    needField.value = defaultNeed;
+    if (selectionNotice) {
+      selectionNotice.textContent = "Selected service: " + defaultNeed.split(" — ")[0];
+      selectionNotice.hidden = false;
+    }
+  }
   document.querySelectorAll("[data-need]").forEach((el) => {
     el.addEventListener("click", () => {
       const need = el.getAttribute("data-need");

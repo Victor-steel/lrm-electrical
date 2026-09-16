@@ -29,6 +29,7 @@ Jobs are quoted, then carried out on site. Domestic work includes sockets, switc
 ## Capabilities and Constraints
 
 - Instant quote form: Name, Phone, optional Email, What do you need? The form is the enquiry intake (`data-enquiry="quote"`). Mock submit via `mailto:` until a live form backend is connected; the generic WhatsApp link remains an alternative route.
+- Each core domestic service has a dedicated detail page with specific explanations, FAQs, useful quote details and a service-prefilled enquiry form.
 - Call and WhatsApp use `+447526371410`.
 - Email mailbox spelling is the supplied `Info@lrm-electrcial-solutions.co.uk` until Lewis confirms a live domain.
 - Undecided / not supplied: trading hours, insurance wording, company number, Instagram/Facebook, emergency/24-7 claim, real job photos, live Google reviews.
