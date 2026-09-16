@@ -549,6 +549,7 @@ input, textarea { caret-color: var(--live-bright); }
 }
 .services-intro__photo .shot__flag a:hover,
 .services-intro__photo .shot__flag a:focus-visible { color: #fff; }
+.services-intro__actions { margin-top: 1.35rem; }
 
 @media (min-width: 48rem) {
   .services-intro {
@@ -1500,6 +1501,17 @@ input, textarea { caret-color: var(--live-bright); }
   vertical-align: 0.2em;
 }
 .route__live { color: var(--live); }
+.route__note {
+  margin: 0.95rem 0 0;
+  max-width: 44ch;
+}
+.route__note a {
+  color: var(--live-ink);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.route__note a:hover,
+.route__note a:focus-visible { color: var(--ink); }
 
 /* —— FAQs —— */
 .faqs {
