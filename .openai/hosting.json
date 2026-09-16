@@ -1,6 +1,6 @@
 {
   "project_id": "appgprj_6aaa4407383481918bee07f02f16421a",
   "static": {
-    "directory": "."
+    "directory": "dist"
   }
 }
