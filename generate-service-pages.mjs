@@ -84,7 +84,7 @@ const services = [
     eyebrow: "Understand the condition of your electrics",
     description: "Electrical inspections, testing and certification for homeowners across Carlisle, Cumbria and South West Scotland.",
     intro: "Tell Lewis what needs checking and why. He can explain the suitable next step, what the inspection involves and what information you will receive before the work begins.",
-    image: "testing",
+    image: "inspection-testing-supplied",
     imageAlt: "Electrical installation testing instrument on a workbench",
     imageFlag: "Illustrative stock image",
     imageWidth: 800,

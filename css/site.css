@@ -893,8 +893,28 @@ input, textarea { caret-color: var(--live-bright); }
   color: var(--muted);
   overflow-wrap: break-word;
 }
+.spine__featured a {
+  grid-template-columns: minmax(9rem, 0.58fr) minmax(0, 1fr);
+  align-items: center;
+  gap: 1rem;
+}
+.spine__thumb {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  border: 1px solid var(--hairline);
+}
+.spine__body {
+  display: grid;
+  gap: 0.18rem;
+  min-width: 0;
+  color: inherit;
+}
 @media (max-width: 43.99rem) {
   .spine span { max-width: 34ch; }
+  .spine__featured a { grid-template-columns: 1fr; }
+  .spine__thumb { max-width: 24rem; }
 }
 
 .spine--wide {
