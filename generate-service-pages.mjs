@@ -5,58 +5,58 @@ const services = [
     slug: "domestic-electrical",
     title: "Domestic Electrical",
     eyebrow: "Electrical work around the home",
-    description: "Sockets, switches, indoor and outdoor lighting, general installations and practical upgrades for homes across Carlisle, Cumbria and South West Scotland.",
-    intro: "Whether you need one small change or a list of improvements, Lewis can look at the existing installation, explain what is involved and quote the work before it starts.",
+    description: "Sockets, switches, lighting and practical electrical upgrades for homes across Carlisle, Cumbria and South West Scotland.",
+    intro: "From one extra socket to a list of improvements, Lewis will assess what is already there, explain the safest and most practical option, and provide a clear quote before the work starts.",
     image: "sockets",
-    imageAlt: "Hands fitting a wall socket",
+    imageAlt: "Electrical socket installation in progress",
     imageFlag: "Illustrative stock image",
-    need: "Domestic Electrical — sockets, switches, lighting, general installations and upgrades",
+    need: "Domestic Electrical — sockets, switches, lighting, installations or upgrades",
     includes: [
-      "Additional or replacement sockets and switches",
-      "Indoor and outdoor lighting and fittings",
-      "New electrical points for home improvements",
-      "General electrical installations and upgrades",
-      "Fault finding and repairs around the home"
+      "Extra or replacement sockets and switches",
+      "Indoor and outdoor lighting",
+      "Electrical points for kitchens, offices and home improvements",
+      "Upgrades to existing domestic installations",
+      "Everyday electrical repairs and fault finding"
     ],
-    note: "Not sure what to call the job? Describe what is not working or what you want to add. A photo of the area is useful, but a simple message is enough to start.",
-    send: ["Your area or postcode", "Which room or part of the property is involved", "What you want added, changed or repaired", "Photos of the existing fitting or area, if useful"],
+    note: "You do not need to know the technical name for the job. Tell Lewis what you want to add, change or repair, and send a photo if it helps show the area.",
+    send: ["Your area or postcode", "The room or part of the property involved", "What you want added, changed or repaired", "A photo of the fitting or area, if useful"],
     faqs: [
-      ["Can I ask about a small electrical job?", "Yes. Send the details of what you need, or call Lewis to talk it through. He can explain the next step and quote before work starts."],
-      ["Can you help if I am not sure what service I need?", "Yes. Describe the problem or the change you want, and Lewis can point you towards the right domestic service."],
-      ["Do you cover areas outside Carlisle?", "Yes. LRM covers Carlisle, Cumbria and South West Scotland. Send the postcode if you are unsure."]
+      ["Can I ask about a small electrical job?", "Yes. LRM takes on domestic work ranging from individual sockets and lights to larger upgrades. Send the details and Lewis will explain the next step."],
+      ["What if I do not know which service I need?", "Describe what is happening or what you want to change. Lewis will identify the right service and let you know what information is needed for a quote."],
+      ["Do you work outside Carlisle?", "Yes. LRM covers Carlisle, Cumbria and South West Scotland. Send your postcode if you are unsure whether your property is within the coverage area."]
     ]
   },
   {
     slug: "rewires",
     title: "Full & Partial Rewires",
-    eyebrow: "Rewiring for homes",
-    description: "Full and partial home rewires across Carlisle, Cumbria and South West Scotland, with the scope explained and quoted before work starts.",
-    intro: "A rewire is easier to plan when you know what you want to keep, move or add. Lewis can discuss the rooms involved, the existing installation and the changes you want before preparing a clear quote.",
+    eyebrow: "Rewiring planned around your home",
+    description: "Full and partial rewires planned around your property, the rooms involved and the changes you want to make.",
+    intro: "A rewire affects more than the cables behind the walls. Lewis will discuss how the property is used, where you need sockets and lighting, and whether the work covers the whole home or selected areas before setting out the proposed work.",
     image: "rewire",
-    imageAlt: "Electrical cables being routed into a wall during a rewire",
+    imageAlt: "Electrical cables routed during a home rewire",
     imageFlag: "Illustrative stock image",
     need: "Rewires — full or partial home rewire",
     includes: [
       "Full home rewires",
-      "Partial rewires for selected areas",
-      "Rewiring planned alongside home improvements",
-      "New socket, switch and lighting positions discussed as part of the work",
-      "Testing and certification when the work requires it"
+      "Partial rewires for selected rooms or circuits",
+      "Rewiring alongside renovations and home improvements",
+      "Planning new socket, switch and lighting positions",
+      "Testing and certification when required"
     ],
-    note: "Start with the property type, the rooms involved and any work already planned. If the home is occupied, mention that too so the first conversation is realistic.",
-    send: ["The property location and type", "Whether you need a full or partial rewire", "The rooms or areas involved", "Any planned changes to sockets, switches or lighting"],
+    note: "Tell Lewis whether the property is occupied and about any renovation work already planned. That context helps make the first conversation and quote more realistic.",
+    send: ["The property location and type", "Whether you expect a full or partial rewire", "The rooms or circuits involved", "Any planned changes to sockets, switches or lighting"],
     faqs: [
-      ["Do you carry out partial rewires?", "Yes. Lewis takes on both full and partial rewires and can discuss which areas of the home are involved."],
-      ["Can I include new socket and lighting positions?", "Yes. Describe the changes you want when you request a quote so Lewis can include them in the discussion."],
-      ["How do I start a rewire quote?", "Send the property location, the rooms involved and what you want to change. Lewis will explain the next step and quote before work starts."]
+      ["Do you carry out partial rewires?", "Yes. Lewis carries out full and partial rewires and can help define which areas need to be included."],
+      ["Can new socket and lighting positions be planned at the same time?", "Yes. Include the changes you want when you enquire so the proposed layout can be discussed as part of the work."],
+      ["What should I send for a rewire quote?", "Start with the property type, location, rooms involved and whether it is occupied. Add any plans or photos that help explain the changes you want."]
     ]
   },
   {
     slug: "consumer-unit-upgrades",
     title: "Consumer Unit Upgrades",
     eyebrow: "Replacing and modernising your board",
-    description: "Consumer unit replacements and upgrades for homes across Carlisle, Cumbria and South West Scotland, with the proposed work explained before it starts.",
-    intro: "If the existing board is dated, damaged or no longer suits the home, Lewis can look at what is there and explain the options before quoting. A clear photo is a useful way to start.",
+    description: "Consumer unit replacements and upgrades, with your existing installation checked and the proposed work explained clearly.",
+    intro: "If your consumer unit is dated, damaged or no longer suitable for the property, Lewis can review what is fitted, explain the available route and provide a clear quote for the work required.",
     image: "consumer-unit-supplied",
     imageAlt: "Consumer unit installation with protective devices and wiring",
     imageFlag: "Supplied consumer unit photo",
@@ -64,53 +64,53 @@ const services = [
     imageHeight: 878,
     need: "Consumer Unit Upgrades — replacement or modernisation",
     includes: [
-      "Consumer unit replacements",
+      "Replacement of older consumer units",
       "Modernisation of an existing board",
-      "Review of the existing installation before quoting",
-      "Clear explanation of the proposed work and next steps",
+      "Review of the current installation before work is agreed",
+      "Clear explanation of the proposed upgrade",
       "Testing and certification when required"
     ],
-    note: "A photo of the current consumer unit and the surrounding area can make the first conversation much more useful. Add the property location and anything you have been told about the board.",
-    send: ["A clear photo of the current consumer unit", "Your property location", "Anything you have been told about the existing board", "Any electrical issues you want Lewis to know about"],
+    note: "A clear photo of the existing consumer unit and the area around it is the best place to start. Include any faults, recent test results or advice you have already received.",
+    send: ["A clear photo of the current consumer unit", "Your area or postcode", "Why you are considering an upgrade", "Any faults or previous test information"],
     faqs: [
-      ["Can Lewis look at my current consumer unit first?", "Yes. Send a photo and explain why you are considering an upgrade. Lewis can then talk through the next step."],
-      ["Will I get a quote before the work starts?", "Yes. Quotes are free and the proposed work is explained before it starts."],
-      ["Do you cover homes outside Carlisle?", "Yes. LRM covers Carlisle, Cumbria and South West Scotland. Send the postcode if you are unsure."]
+      ["Can Lewis look at my current consumer unit before I decide?", "Yes. Send a clear photo and explain why you are considering an upgrade. Lewis can then advise on the next step."],
+      ["Will the existing installation be considered?", "Yes. A consumer unit upgrade is discussed in the context of the installation already in the property, with the necessary checks and work explained before you proceed."],
+      ["Will I receive a quote first?", "Yes. Lewis explains the proposed work and provides a free, no-obligation quote before the job starts."]
     ]
   },
   {
     slug: "inspection-testing",
     title: "Inspection & Testing",
     eyebrow: "Understand the condition of your electrics",
-    description: "Electrical inspections, testing and certification for homeowners across Carlisle, Cumbria and South West Scotland.",
-    intro: "Tell Lewis what needs checking and why. He can explain the suitable next step, what the inspection involves and what information you will receive before the work begins.",
+    description: "Domestic electrical inspections and testing, with clear findings and practical next steps for your property.",
+    intro: "Whether you need an inspection for peace of mind, planned work or a specific concern, Lewis will establish what needs checking, explain what the inspection covers and talk you through the findings in plain English.",
     image: "inspection-testing-supplied",
-    imageAlt: "Electrical installation testing instrument on a workbench",
-    imageFlag: "Illustrative stock image",
+    imageAlt: "Electrical installation testing instrument",
+    imageFlag: "Supplied inspection and testing photo",
     imageWidth: 800,
     imageHeight: 450,
     need: "Inspection & Testing — electrical inspection, testing or certification",
     includes: [
-      "Electrical inspections",
-      "Testing of domestic electrical installations",
-      "Checks connected with planned electrical work",
-      "Clear explanation of findings and recommended next steps",
-      "Certification when the work requires it"
+      "Inspection of domestic electrical installations",
+      "Testing linked to planned electrical work",
+      "Investigation of known concerns",
+      "Clear explanation of findings and recommended actions",
+      "Certification when required"
     ],
-    note: "Say what you need the inspection for and include any deadline you are working towards. Lewis can then explain the appropriate route and what to send first.",
-    send: ["The property location and type", "What you need checked", "Why you need the inspection or test", "Any known problems or previous information"],
+    note: "Tell Lewis why you need the inspection and whether you are working towards a deadline. Any previous certificates or information about known issues can also help.",
+    send: ["The property location and type", "What you need checked", "Why you need the inspection or test", "Any deadline, known fault or previous information"],
     faqs: [
-      ["What information should I send first?", "Explain what you need checked, why you need it, where the property is and any deadline you are working towards."],
-      ["Will Lewis explain the findings?", "Yes. Clear communication and plain English are part of the service, including an explanation of what the findings mean."],
-      ["Will I receive a certificate?", "When the work needs one, Lewis will explain which certificate applies when he quotes."]
+      ["What information should I send first?", "Explain what you need checked, why you need it, where the property is and whether you have a deadline or previous electrical information."],
+      ["Will the findings be explained clearly?", "Yes. Lewis will explain what has been found, what it means for the property and any recommended next step."],
+      ["Will I receive a certificate?", "Where the inspection or work requires certification, Lewis will explain which document applies before the job is agreed."]
     ]
   },
   {
     slug: "ev-charger-installation",
     title: "EV Charger Installation",
-    eyebrow: "Home charging points",
-    description: "Home EV charger installation across Carlisle, Cumbria and South West Scotland, planned around your parking position and existing electrics.",
-    intro: "To start a useful quote, Lewis needs to understand where the vehicle is parked, where the consumer unit sits and whether you already have a charger in mind. A few photos can help show the route.",
+    eyebrow: "Home charging planned properly",
+    description: "Home EV charger installation planned around your parking position, chosen charger and existing electrical installation.",
+    intro: "A useful EV charger quote starts with the layout of the property. Lewis will consider where the vehicle is parked, the proposed charger position, the cable route and the existing consumer unit before explaining the installation.",
     image: "ev-charger",
     imageAlt: "Home EV charger mounted on a white brick wall",
     imageFlag: "Supplied EV charger photo",
@@ -119,70 +119,70 @@ const services = [
     need: "EV Charger Installation — home charging point",
     includes: [
       "Home EV charging point installation",
-      "Discussion of the proposed charger position",
-      "Review of the route from the consumer unit to the charger",
-      "Clear quotation before installation",
+      "Planning the charger position and cable route",
+      "Review of the existing consumer unit and electrical supply",
+      "Installation of a chosen suitable charger",
       "Testing and certification when required"
     ],
-    note: "Photos showing the parking position, proposed charger wall and consumer unit help Lewis understand the layout before visiting. If you have chosen a model, include that too.",
-    send: ["Your property location", "Where the vehicle is normally parked", "Photos of the proposed charger position and consumer unit", "The charger model, if you have already chosen one"],
+    note: "Photos of the parking space, proposed charger wall and consumer unit help Lewis understand the layout. If you have already chosen a charger, include the make and model.",
+    send: ["Your area or postcode", "Where the vehicle is normally parked", "Photos of the charger position and consumer unit", "The charger make and model, if already chosen"],
     faqs: [
-      ["Can you install a home EV charger?", "Yes. Home charging points are one of LRM’s domestic electrical services."],
-      ["Do I need to choose a charger first?", "If you already have one in mind, include the model. If not, explain how you want to use the charger when you contact Lewis."],
-      ["What helps with an EV charger quote?", "Send the property location, parking position and photos of the proposed charger wall and consumer unit if you can. Lewis quotes before the work starts."]
+      ["Can LRM install a home EV charger?", "Yes. Lewis installs home EV charging points across Carlisle, Cumbria and South West Scotland."],
+      ["Do I need to choose a charger before I enquire?", "No. If you have already chosen one, send the make and model. Otherwise, explain your vehicle, parking position and how you expect to use the charger."],
+      ["What helps with an EV charger quote?", "Send your postcode and photos showing the parking space, proposed charger position and consumer unit. This helps Lewis understand the likely route before discussing the job."]
     ]
   },
   {
     slug: "fault-finding-repairs",
     title: "Fault Finding & Repairs",
     eyebrow: "When something electrical is not working",
-    description: "Call-outs, fault finding and electrical repairs for homes across Carlisle, Cumbria and South West Scotland.",
-    intro: "If a circuit, socket or light is behaving unexpectedly, explain what you can see, where it is happening and when it started. Lewis can then talk you through the next step.",
+    description: "Domestic call-outs, fault finding and repairs, with the cause investigated and the next step explained clearly.",
+    intro: "Intermittent power, a tripping circuit or a fitting that has stopped working can have several causes. Tell Lewis what is happening, where it is happening and when it started so he can arrange the right next step.",
     image: "fault-finding",
-    imageAlt: "Electrician working on an external electrical enclosure at a brick home",
+    imageAlt: "LRM electrician investigating an external electrical fault at a home",
     imageFlag: "LRM fault-finding call-out",
     imagePosition: "50% 68%",
     imageWidth: 1152,
     imageHeight: 1536,
     need: "Fault Finding & Repairs — electrical fault at home",
     includes: [
-      "Electrical fault finding",
-      "Repairs to domestic electrical installations",
-      "Call-outs across the coverage area",
-      "Clear explanation of what has been found",
-      "A quote before any additional planned work"
+      "Domestic electrical fault finding",
+      "Investigation of tripping circuits and loss of power",
+      "Repairs to sockets, lighting and fixed electrical installations",
+      "Call-outs across the LRM coverage area",
+      "Clear explanation of the fault and repair options"
     ],
-    note: "Call-outs are available. Call Lewis and explain what is happening, or send a photo and the property location so he can discuss the next step with you.",
-    send: ["Your location", "What is not working", "Which rooms, sockets, lights or circuits are affected", "When it started and anything that happened beforehand"],
+    note: "Call-outs are available. Describe what has stopped working, which rooms or circuits are affected and anything that happened immediately beforehand.",
+    send: ["Your location", "What is not working or what keeps happening", "Which rooms, sockets, lights or circuits are affected", "When it started and anything that happened beforehand"],
     faqs: [
-      ["Do you take call-outs?", "Yes. Call 07526 371410 or send the details to Lewis, including what is not working and where it is happening."],
-      ["What should I explain on the phone?", "Say what is not working, which rooms or circuits are affected, when it began and anything that happened beforehand."],
-      ["Which areas do you cover?", "LRM covers Carlisle, Cumbria and South West Scotland. Send the postcode if you are unsure."]
+      ["Does LRM take electrical call-outs?", "Yes. Call Lewis on 07526 371410 or send the details, including what is affected and where the property is."],
+      ["What should I explain when I call?", "Say what is not working, whether anything is tripping, which areas are affected and when the problem started."],
+      ["Can I send a photo or video?", "Yes. WhatsApp is useful for showing the fitting, consumer unit or visible signs of the problem before Lewis responds."]
     ]
   },
   {
     slug: "smoke-heat-alarms",
     title: "Smoke & Heat Alarms",
     eyebrow: "Installation and upgrades",
-    description: "Smoke and heat alarm installation and upgrades for homes across Carlisle, Cumbria and South West Scotland.",
-    intro: "Tell Lewis what alarms are already in the property, where they are fitted and what you want to add or change. He can explain the proposed work and provide a free quote before it starts.",
+    description: "Smoke and heat alarm installation and upgrades planned around the property and the alarms already fitted.",
+    intro: "Lewis can install new alarms or review an existing arrangement. Start by explaining the property type, what is currently fitted and which rooms or areas you want to cover.",
     image: "smoke-alarm",
-    imageAlt: "Smoke alarm fitted to a ceiling",
+    imageAlt: "Smoke alarm installed on a ceiling",
     imageFlag: "Illustrative stock image",
     need: "Smoke & Heat Alarms — installation or upgrade",
     includes: [
-      "Smoke alarm installation",
-      "Heat alarm installation",
+      "New smoke alarm installation",
+      "Heat alarms for suitable areas",
       "Upgrades to existing alarm arrangements",
-      "Review of the planned alarm positions",
+      "Planning alarm positions around the property",
       "Testing and certification when required"
     ],
-    note: "Photos of the existing alarms and a short description of the property help Lewis understand what is already fitted. Include the areas you want to protect or change.",
-    send: ["Your property location and type", "What alarms are currently fitted", "What you want to add or change", "Photos of existing alarms, if available"],
+    note: "Photos of the existing alarms and a short description of the property help Lewis understand what is already fitted and what you want to improve.",
+    send: ["Your property location and type", "What alarms are currently fitted", "What you want to add or change", "Photos of the existing alarms, if available"],
     faqs: [
-      ["Can Lewis upgrade existing alarms?", "Yes. Smoke and heat alarm installation and upgrades are listed services. Send a photo of what is fitted now if useful."],
-      ["What details help with the quote?", "Explain what is fitted now, what you want changed, where the property is and which areas are involved."],
-      ["Do you provide free quotes?", "Yes. Lewis explains the proposed work and provides a free quote before it starts."]
+      ["Can Lewis upgrade alarms that are already fitted?", "Yes. Send a photo of the existing alarms and explain what you want to change so Lewis can advise on the next step."],
+      ["What details help with the quote?", "Include the property type, the alarms currently fitted, the areas involved and whether you want a new installation or an upgrade."],
+      ["Do you provide free quotes?", "Yes. Lewis explains the proposed work and provides a free, no-obligation quote before it starts."]
     ]
   }
 ];
@@ -193,21 +193,51 @@ const esc = (value) => String(value)
   .replaceAll(">", "&gt;")
   .replaceAll('"', "&quot;");
 
+const formMarkup = (service) => `<form class="form reveal" id="quote" data-enquiry="quote" data-default-need="${esc(service.need)}" action="mailto:Info@lrm-electrcial-solutions.co.uk" method="post">
+          <h2>Request a free quote</h2>
+          <p class="form__lede">This enquiry is set to ${esc(service.title)}. Add your contact details, location and a short description so Lewis can understand the job and reply directly.</p>
+          <p class="form__selection" id="quote-selection" aria-live="polite" hidden></p>
+          <p class="form__prompt" id="quote-guidance"><strong>Useful details:</strong> ${esc(service.send.join(" · "))}.</p>
+          <label class="form__honeypot" aria-hidden="true">Website<input type="text" name="website" tabindex="-1" autocomplete="off" /></label>
+          <label for="q-name">Name<input type="text" name="name" id="q-name" autocomplete="name" required /></label>
+          <label for="q-phone">Phone<input type="tel" name="phone" id="q-phone" autocomplete="tel" inputmode="tel" required /></label>
+          <label for="q-area">Area or postcode<input type="text" name="area" id="q-area" autocomplete="postal-code" required placeholder="Example: Carlisle or CA3" /></label>
+          <label for="q-email">Email <span>(optional)</span><input type="email" name="email" id="q-email" autocomplete="email" inputmode="email" /></label>
+          <label for="q-need">What do you need?<textarea name="need" id="q-need" required aria-describedby="quote-guidance" placeholder="Tell Lewis what you want changed, what is happening now and anything useful about the property…"></textarea></label>
+          <div class="form__status" id="quote-status" aria-live="polite" tabindex="-1" hidden></div>
+          <button class="btn btn--primary" type="submit"><span>Send quote request</span></button>
+          <p class="form__alternate">Want to share photos? <a href="https://wa.me/447526371410">Message Lewis on WhatsApp</a>.</p>
+          <p class="form__note">Your enquiry is sent securely to LRM through FormSubmit. Please do not include payment or identity documents. See the <a href="./privacy.html">privacy note</a>.</p>
+        </form>`;
+
 const page = (service) => {
   const canonical = `https://lrm-electrical-solutions.co.uk/${service.slug}.html`;
   const schema = {
     "@context": "https://schema.org",
-    "@type": "Service",
-    name: service.title,
-    description: service.description,
-    url: canonical,
-    areaServed: ["Carlisle", "Cumbria", "South West Scotland"],
-    provider: {
-      "@type": "Electrician",
-      name: "LRM Electrical Solutions",
-      telephone: "+447526371410",
-      email: "Info@lrm-electrcial-solutions.co.uk"
-    }
+    "@graph": [
+      {
+        "@type": "Service",
+        name: service.title,
+        description: service.description,
+        url: canonical,
+        areaServed: ["Carlisle", "Cumbria", "South West Scotland"],
+        provider: {
+          "@type": "Electrician",
+          "@id": "https://lrm-electrical-solutions.co.uk/#business",
+          name: "LRM Electrical Solutions",
+          telephone: "+447526371410",
+          email: "Info@lrm-electrcial-solutions.co.uk"
+        }
+      },
+      {
+        "@type": "FAQPage",
+        mainEntity: service.faqs.map(([name, text]) => ({
+          "@type": "Question",
+          name,
+          acceptedAnswer: { "@type": "Answer", text }
+        }))
+      }
+    ]
   };
   const faqMarkup = service.faqs
     .map(([question, answer], index) => `<details${index === 0 ? " open" : ""}><summary>${esc(question)}</summary><p>${esc(answer)}</p></details>`)
@@ -224,59 +254,59 @@ const page = (service) => {
   <meta property="og:title" content="${esc(service.title)} | LRM Electrical Solutions" />
   <meta property="og:description" content="${esc(service.description)}" />
   <meta property="og:type" content="website" />
+  <meta property="og:locale" content="en_GB" />
+  <meta property="og:site_name" content="LRM Electrical Solutions" />
   <meta property="og:url" content="${canonical}" />
   <meta property="og:image" content="https://lrm-electrical-solutions.co.uk/assets/logo-512.png" />
+  <meta property="og:image:alt" content="LRM Electrical Solutions" />
   <meta name="twitter:card" content="summary" />
   <meta name="theme-color" content="#07080A" />
   <link rel="icon" type="image/png" href="./assets/favicon.png" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&amp;family=Outfit:wght@600;700;800&amp;family=Source+Sans+3:ital,wght@0,400;0,600;0,700;1,400&amp;display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="./css/site.css?v=33" />
+  <link rel="stylesheet" href="./css/site.css?v=40" />
   <script type="application/ld+json">${JSON.stringify(schema)}</script>
   <noscript><style>.reveal{opacity:1;transform:none}</style></noscript>
 </head>
 <body class="service-page">
   <a class="skip" href="#main">Skip to content</a>
-  <svg class="sprite" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-    <symbol id="zig" viewBox="0 0 28 18" fill="none"><path d="M3 15 H10 L18 3 H25" stroke="currentColor" stroke-width="1.7"/><circle cx="3" cy="15" r="2.1" stroke="currentColor" stroke-width="1.5"/><circle cx="25" cy="3" r="2.1" stroke="currentColor" stroke-width="1.5"/></symbol>
-  </svg>
+  <svg class="sprite" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><symbol id="zig" viewBox="0 0 28 18" fill="none"><path d="M3 15 H10 L18 3 H25" stroke="currentColor" stroke-width="1.7"/><circle cx="3" cy="15" r="2.1" stroke="currentColor" stroke-width="1.5"/><circle cx="25" cy="3" r="2.1" stroke="currentColor" stroke-width="1.5"/></symbol></svg>
   <header class="nav">
     <a class="nav__brand" href="./index.html#top" aria-label="LRM Electrical Solutions home"><img class="wordmark-lrm" src="./assets/wordmark-lrm.png" alt="" width="688" height="213" /><span class="wordmark-rest">Electrical Solutions</span></a>
     <nav class="nav__links" aria-label="Primary"><a href="./index.html#services">Services</a><a href="./index.html#about">About</a><a href="./index.html#contact">Contact</a></nav>
     <div class="nav__actions"><a class="nav__call" href="tel:+447526371410"><span class="nav__call-short">Call</span><span class="nav__call-num">07526 371410</span></a><a class="btn btn--primary btn--nav" href="#quote"><span class="btn__short">Free quote</span><span class="btn__full">Get a free quote</span></a><button class="nav__toggle" type="button" aria-expanded="false" aria-controls="nav-panel"><span class="visually-hidden">Menu</span><svg width="18" height="12" viewBox="0 0 18 12" aria-hidden="true"><path d="M0 1h18M0 6h18M0 11h18" stroke="currentColor" stroke-width="1.6"/></svg></button></div>
-    <nav class="nav__panel" id="nav-panel" hidden aria-label="Mobile"><a href="./index.html#services">All services</a><a href="./index.html#about">About</a><a href="./index.html#contact">Contact</a><a href="#quote">Get a free quote</a><a href="tel:+447526371410">Call 07526 371410</a><a href="https://wa.me/447526371410">WhatsApp</a></nav>
+    <nav class="nav__panel" id="nav-panel" hidden aria-label="Mobile"><a href="./index.html#services">All services</a><a href="./index.html#about">About Lewis</a><a href="./index.html#contact">Contact</a><a href="#quote">Get a free quote</a><a href="tel:+447526371410">Call 07526 371410</a><a href="https://wa.me/447526371410">WhatsApp Lewis</a></nav>
   </header>
   <nav class="dock" aria-label="Quick contact"><a class="dock__call" href="tel:+447526371410">Call Lewis</a><a class="dock__quote" href="#quote">Get a free quote</a></nav>
 
   <main id="main">
     <section class="service-hero">
       <figure class="service-hero__media"><img src="./assets/${service.image}.jpg" srcset="./assets/${service.image}-768.jpg 768w, ./assets/${service.image}.jpg ${service.imageWidth ?? 1536}w" sizes="(min-width: 48rem) 40vw, 100vw" alt="${esc(service.imageAlt)}" width="${service.imageWidth ?? 1536}" height="${service.imageHeight ?? 1024}" style="object-position: ${service.imagePosition ?? "50% 50%"};" fetchpriority="high" /><figcaption class="shot__flag">${esc(service.imageFlag)}</figcaption></figure>
-      <div class="service-hero__content"><a class="service-breadcrumb" href="./index.html#services"><span aria-hidden="true">←</span> All domestic services</a><p class="service-hero__eyebrow">${esc(service.eyebrow)}</p><h1>${esc(service.title)}</h1><p class="service-hero__lede">${esc(service.description)}</p><div class="cta-row"><a class="btn btn--primary" href="#quote">Get a free quote</a><a class="btn btn--ghost" href="tel:+447526371410">Call 07526 371410</a></div><p class="service-hero__contact-line">Prefer to send a photo? <a href="https://wa.me/447526371410">WhatsApp Lewis <span aria-hidden="true">→</span></a></p></div>
+      <div class="service-hero__content"><a class="service-breadcrumb" href="./index.html#services"><span aria-hidden="true">←</span> All domestic services</a><p class="service-hero__eyebrow">${esc(service.eyebrow)}</p><h1>${esc(service.title)}</h1><p class="service-hero__lede">${esc(service.description)}</p><div class="cta-row"><a class="btn btn--primary" href="#quote">Get a free quote</a><a class="btn btn--ghost" href="tel:+447526371410">Call Lewis</a></div><p class="service-hero__contact-line">Want to send a photo first? <a href="https://wa.me/447526371410">WhatsApp Lewis <span aria-hidden="true">→</span></a></p></div>
     </section>
 
-    <section class="service-proof" aria-label="Why choose LRM"><div class="service-proof__grid"><span>Fully qualified</span><span>Quoted before work starts</span><span>You deal with Lewis</span></div></section>
+    <section class="service-proof" aria-label="Why choose LRM"><div class="service-proof__grid"><span>Fully qualified</span><span>Free quote before work starts</span><span>Lewis handles your job directly</span></div></section>
 
     <section class="service-detail">
-      <div class="wrap service-detail__grid reveal"><div class="service-detail__intro"><p class="service-hero__eyebrow">What we can help with</p><h2>${esc(service.title)}</h2><p>${esc(service.intro)}</p><p class="service-note">${esc(service.note)}</p></div><ul class="service-checklist">${service.includes.map((item) => `<li>${esc(item)}</li>`).join("")}</ul></div>
+      <div class="wrap service-detail__grid reveal"><div class="service-detail__intro"><p class="service-hero__eyebrow">What the service covers</p><h2>${esc(service.title)}</h2><p>${esc(service.intro)}</p><p class="service-note">${esc(service.note)}</p></div><ul class="service-checklist">${service.includes.map((item) => `<li>${esc(item)}</li>`).join("")}</ul></div>
     </section>
 
     <section class="service-detail service-detail--white">
-      <div class="wrap service-process reveal"><p class="service-hero__eyebrow">Simple process</p><h2>Clear from enquiry to quote</h2><div class="service-process__steps"><div class="service-process__step"><strong>Tell Lewis what you need</strong><p>Share your location and a few details, or call if it is easier to explain the job.</p></div><div class="service-process__step"><strong>Lewis explains the work</strong><p>Ask questions directly with the electrician carrying out the work.</p></div><div class="service-process__step"><strong>Get a clear quote</strong><p>Review what is proposed before any work starts.</p></div></div><p class="service-details-inline"><strong>Useful first details:</strong> ${esc(service.send.join(" · "))}.</p></div>
+      <div class="wrap service-process reveal"><p class="service-hero__eyebrow">How it works</p><h2>A clear route from enquiry to quote</h2><div class="service-process__steps"><div class="service-process__step"><strong>Share the job</strong><p>Tell Lewis what you need, where the property is and send any useful photos.</p></div><div class="service-process__step"><strong>Discuss the options</strong><p>Lewis explains the likely work and asks for anything else needed to quote accurately.</p></div><div class="service-process__step"><strong>Review the quote</strong><p>You receive a clear proposal before any work is agreed or started.</p></div></div><p class="service-details-inline"><strong>Useful first details:</strong> ${esc(service.send.join(" · "))}.</p></div>
     </section>
 
     <section class="service-detail" aria-labelledby="questions-title"><div class="wrap"><div class="section__head reveal"><p class="service-hero__eyebrow">Before you enquire</p><h2 class="section__title" id="questions-title">Common questions</h2></div><div class="faqs reveal">${faqMarkup}</div></div></section>
 
-    <section class="service-quote" id="contact"><div class="wrap service-quote__grid"><div class="service-quote__copy reveal"><p class="service-hero__eyebrow">Free quote</p><h2>Ask Lewis about ${esc(service.title)}</h2><p>Share your area, the room or circuit involved and a short description of the job. If photos will help, send them on WhatsApp and Lewis can pick up the conversation from there.</p><div class="divider" aria-hidden="true"><span class="divider__line"></span><span class="divider__node"></span><span class="divider__line"></span></div><a class="contact__phone" href="tel:+447526371410">07526 371410</a><div class="cta-row"><a class="btn btn--ghost" href="tel:+447526371410">Call Lewis</a><a class="btn btn--ghost" href="https://wa.me/447526371410">WhatsApp</a></div></div>
-        <form class="form reveal" id="quote" data-enquiry="quote" data-default-need="${esc(service.need)}" action="mailto:Info@lrm-electrcial-solutions.co.uk" method="post"><h2>Request a free quote</h2><p class="form__lede">This enquiry is already set to ${esc(service.title)}. Add your area, contact details and a short description of the job; Lewis will use it to understand what you need before quoting.</p><p class="form__selection" id="quote-selection" aria-live="polite" hidden></p><p class="form__prompt" id="quote-guidance"><strong>Useful details:</strong> your area, what needs doing, and what you can see now. The more context you share, the more useful the first reply.</p><label for="q-name">Name<input type="text" name="name" id="q-name" autocomplete="name" required /></label><label for="q-phone">Phone<input type="tel" name="phone" id="q-phone" autocomplete="tel" inputmode="tel" required /></label><label for="q-area">Area or postcode<input type="text" name="area" id="q-area" autocomplete="postal-code" required placeholder="Example: Carlisle or CA3" /></label><label for="q-email">Email (optional)<input type="email" name="email" id="q-email" autocomplete="email" inputmode="email" /></label><label for="q-need">What do you need?<textarea name="need" id="q-need" required aria-describedby="quote-guidance" placeholder="Tell Lewis what is happening, what you want changed and where the property is…"></textarea></label><button class="btn btn--primary" type="submit">Send quote request by email</button><p class="form__alternate">Prefer to message or share photos? <a href="https://wa.me/447526371410">Open WhatsApp with Lewis</a>.</p><p class="form__note">No website account is needed. Your email app opens with the details filled in; review them there and send to Lewis. See the <a href="./privacy.html">privacy note</a>.</p></form>
+    <section class="service-quote" id="contact"><div class="wrap service-quote__grid"><div class="service-quote__copy reveal"><p class="service-hero__eyebrow">Free, no-obligation quote</p><h2>Talk to Lewis about ${esc(service.title)}</h2><p>Share the property location and a short description of the job. Lewis will reply directly, explain the next step and provide a quote before work starts.</p><div class="divider" aria-hidden="true"><span class="divider__line"></span><span class="divider__node"></span><span class="divider__line"></span></div><a class="contact__phone" href="tel:+447526371410">07526 371410</a><div class="cta-row"><a class="btn btn--ghost" href="tel:+447526371410">Call Lewis</a><a class="btn btn--ghost" href="https://wa.me/447526371410">WhatsApp Lewis</a></div></div>
+        ${formMarkup(service)}
       </div></section>
   </main>
-  <footer class="footer"><div class="wrap"><div class="footer__grid"><div><div class="footer__brand"><img src="./assets/logo-512.png" alt="" width="30" height="30" />LRM Electrical Solutions</div><p>Domestic electrician in Carlisle covering Cumbria and South West Scotland. Power. Precision. Professional. Call Lewis directly for a free quote.</p></div><div><h2>Contact</h2><ul><li><a href="tel:+447526371410">07526 371410</a></li><li><a href="mailto:Info@lrm-electrcial-solutions.co.uk">Info@lrm-electrcial-solutions.co.uk</a></li><li><a href="https://wa.me/447526371410">WhatsApp</a></li></ul></div><div><h2>Services</h2><ul><li><a href="./index.html#services">All domestic services</a></li><li><a href="./index.html#about">About Lewis</a></li><li><a href="./index.html#contact">Contact</a></li></ul></div></div><div class="footer__bottom"><span>© LRM Electrical Solutions. Lewis Mitchinson.</span><a href="./privacy.html">Privacy</a></div></div></footer>
-  <script src="./js/site.js?v=5"></script>
+  <footer class="footer"><div class="wrap"><div class="footer__grid"><div><div class="footer__brand"><img src="./assets/logo-512.png" alt="" width="30" height="30" />LRM Electrical Solutions</div><p>Domestic electrical work across Carlisle, Cumbria and South West Scotland. Clear advice, careful workmanship and free quotes directly from Lewis.</p></div><div><h2>Contact</h2><ul><li><a href="tel:+447526371410">07526 371410</a></li><li><a href="mailto:Info@lrm-electrcial-solutions.co.uk">Info@lrm-electrcial-solutions.co.uk</a></li><li><a href="https://wa.me/447526371410">WhatsApp Lewis</a></li></ul></div><div><h2>Explore</h2><ul><li><a href="./index.html#services">All domestic services</a></li><li><a href="./index.html#about">About Lewis</a></li><li><a href="./index.html#contact">Get a free quote</a></li></ul></div></div><div class="footer__bottom"><span>© LRM Electrical Solutions. Lewis Mitchinson.</span><a href="./privacy.html">Privacy</a></div></div></footer>
+  <script src="./js/site.js?v=6"></script>
 </body>
 </html>`;
 };
 
-for (const service of services) {
-  writeFileSync(new URL(`./${service.slug}.html`, import.meta.url), page(service));
-}
+for (const service of services) writeFileSync(`${service.slug}.html`, page(service));
+console.log(`Generated ${services.length} service pages.`);
