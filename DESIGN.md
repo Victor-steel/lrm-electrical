@@ -66,7 +66,7 @@ Use it as information, not wallpaper:
 
 Hero (short, circuit-led, no background photo) → trust circuit (horizontal snap on mobile) → services (single circuit board linking to detailed service pages, with Carlisle Castle landmark image) → concise why LRM → about and coverage → FAQs → contact + quote form (enquiry intake) → footer. Privacy at `privacy.html`.
 
-Service detail pages reuse the same earth-black, cool-paper and live-blue system. Each opens with a service-specific stand-in image, then explains the job, the quote process, useful information to send, FAQs, related domestic services and a prefilled enquiry form.
+Service detail pages reuse the same earth-black, cool-paper and live-blue system. Each opens with a service-specific image at roughly 40% of the desktop hero and service copy at 60%, then explains the job, the compact quote process, FAQs and a prefilled enquiry form.
 
 On small screens a fixed dock keeps **Call Lewis** and **Get a quote** in the thumb zone. Nav keeps a Call control. No separate services URL.
 
