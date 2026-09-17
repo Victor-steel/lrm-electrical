@@ -822,6 +822,12 @@ input, textarea { caret-color: var(--live-bright); }
   margin: 0;
   max-width: 32ch;
 }
+.why-list--compact {
+  max-width: 60rem;
+}
+@media (min-width: 700px) {
+  .why-list--compact { grid-template-columns: repeat(3, 1fr); }
+}
 
 .spine {
   list-style: none;
@@ -1341,6 +1347,13 @@ input, textarea { caret-color: var(--live-bright); }
   width: 100%;
   min-width: 0;
 }
+.about.about--compact {
+  display: block;
+  max-width: 56rem;
+}
+.about--compact .about__copy {
+  max-width: 48rem;
+}
 .about__eyebrow {
   display: flex;
   align-items: center;
@@ -1493,6 +1506,17 @@ input, textarea { caret-color: var(--live-bright); }
   content: "·";
   margin: 0 0.55rem;
   color: var(--hairline);
+}
+.about__coverage {
+  margin: 1.05rem 0 0;
+  padding-top: 0.85rem;
+  border-top: 1px solid var(--hairline);
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
+  letter-spacing: 0.1em;
+  line-height: 1.55;
+  text-transform: uppercase;
+  color: var(--live-ink);
 }
 
 /* —— Coverage —— */

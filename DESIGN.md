@@ -64,13 +64,13 @@ Use it as information, not wallpaper:
 
 ## Structure
 
-Hero (stacked photo then copy on small screens; full-bleed board photograph on desktop. Get a Quote primary / Call secondary) → trust circuit (horizontal snap on mobile) → services (circuit board linking to detailed service pages) → why LRM → recent work (labelled photo slots) → reviews (empty Google slot) → about (portrait slot) → coverage → FAQs → contact + quote form (enquiry intake) → footer. Privacy at `privacy.html`.
+Hero (short, circuit-led, no background photo) → trust circuit (horizontal snap on mobile) → services (single circuit board linking to detailed service pages, with Carlisle Castle landmark image) → concise why LRM → about and coverage → FAQs → contact + quote form (enquiry intake) → footer. Privacy at `privacy.html`.
 
 Service detail pages reuse the same earth-black, cool-paper and live-blue system. Each opens with a service-specific stand-in image, then explains the job, the quote process, useful information to send, FAQs, related domestic services and a prefilled enquiry form.
 
 On small screens a fixed dock keeps **Call Lewis** and **Get a quote** in the thumb zone. Nav keeps a Call control. No separate services URL.
 
-Work and about images are `data-slot` frames so Lewis’s photos drop in later. Canonical / sitemap use the confirmed website domain `lrm-electrical-solutions.co.uk`; the supplied mailbox spelling remains separate in mailto links.
+Placeholder-heavy work, reviews and portrait sections stay out of the homepage until Lewis supplies real photos and verified customer feedback. Canonical / sitemap use the confirmed website domain `lrm-electrical-solutions.co.uk`; the supplied mailbox spelling remains separate in mailto links.
 
 No people stock. No invented Google reviews, certificates, insurance, or accreditation logos. Work images are stand-ins until Lewis supplies his own. Locked contacts stay exact, including the supplied email spelling `electrcial`.
 
