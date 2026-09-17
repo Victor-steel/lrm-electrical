@@ -58,8 +58,10 @@ const services = [
     description: "Consumer unit replacements and upgrades for homes across Carlisle, Cumbria and South West Scotland, with the proposed work explained before it starts.",
     intro: "If the existing board is dated, damaged or no longer suits the home, Lewis can look at what is there and explain the options before quoting. A clear photo is a useful way to start.",
     image: "hero-consumer-unit",
-    imageAlt: "Older fuse box with exposed wiring",
-    imageFlag: "Illustrative stock image",
+    imageAlt: "Consumer unit installation with protective devices and wiring",
+    imageFlag: "Supplied consumer unit photo",
+    imageWidth: 1560,
+    imageHeight: 878,
     need: "Consumer Unit Upgrades — replacement or modernisation",
     includes: [
       "Consumer unit replacements",
