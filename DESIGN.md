@@ -70,7 +70,7 @@ Service detail pages reuse the same earth-black, cool-paper and live-blue system
 
 On small screens a fixed dock keeps **Call Lewis** and **Get a quote** in the thumb zone. Nav keeps a Call control. No separate services URL.
 
-Work and about images are `data-slot` frames so Lewis’s photos drop in later. Canonical / sitemap use the supplied mailbox host `lrm-electrcial-solutions.co.uk` until a live domain is confirmed.
+Work and about images are `data-slot` frames so Lewis’s photos drop in later. Canonical / sitemap use the confirmed website domain `lrm-electrical-solutions.co.uk`; the supplied mailbox spelling remains separate in mailto links.
 
 No people stock. No invented Google reviews, certificates, insurance, or accreditation logos. Work images are stand-ins until Lewis supplies his own. Locked contacts stay exact, including the supplied email spelling `electrcial`.
 

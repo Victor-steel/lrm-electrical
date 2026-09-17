@@ -185,7 +185,7 @@ const esc = (value) => String(value)
   .replaceAll('"', "&quot;");
 
 const page = (service) => {
-  const canonical = `https://lrm-electrcial-solutions.co.uk/${service.slug}.html`;
+  const canonical = `https://lrm-electrical-solutions.co.uk/${service.slug}.html`;
   const schema = {
     "@context": "https://schema.org",
     "@type": "Service",
@@ -220,7 +220,7 @@ const page = (service) => {
   <meta property="og:description" content="${esc(service.description)}" />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="${canonical}" />
-  <meta property="og:image" content="https://lrm-electrcial-solutions.co.uk/assets/logo-512.png" />
+  <meta property="og:image" content="https://lrm-electrical-solutions.co.uk/assets/logo-512.png" />
   <meta name="twitter:card" content="summary" />
   <meta name="theme-color" content="#07080A" />
   <link rel="icon" type="image/png" href="./assets/favicon.png" />
