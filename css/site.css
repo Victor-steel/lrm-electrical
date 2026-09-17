@@ -571,6 +571,30 @@ input, textarea { caret-color: var(--live-bright); }
 
 .section__head { max-width: 46rem; }
 
+.why-intro {
+  display: grid;
+  gap: 1.5rem;
+  align-items: center;
+}
+.why-intro__logo {
+  display: block;
+  width: clamp(7rem, 22vw, 10rem);
+  height: auto;
+  border-radius: 50%;
+  border: 1px solid var(--hairline);
+  justify-self: start;
+}
+@media (min-width: 48rem) {
+  .why-intro {
+    grid-template-columns: minmax(0, 1fr) clamp(9rem, 15vw, 11rem);
+    gap: clamp(2.5rem, 7vw, 6rem);
+  }
+  .why-intro__logo {
+    width: clamp(9rem, 15vw, 11rem);
+    justify-self: end;
+  }
+}
+
 .local-work { background: var(--neutral); }
 .local-work__eyebrow {
   margin: 0 0 0.75rem;
