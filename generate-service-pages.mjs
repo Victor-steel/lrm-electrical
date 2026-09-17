@@ -112,8 +112,10 @@ const services = [
     description: "Home EV charger installation across Carlisle, Cumbria and South West Scotland, planned around your parking position and existing electrics.",
     intro: "To start a useful quote, Lewis needs to understand where the vehicle is parked, where the consumer unit sits and whether you already have a charger in mind. A few photos can help show the route.",
     image: "ev-charger",
-    imageAlt: "Electric car charging on a residential driveway",
-    imageFlag: "Illustrative stock image",
+    imageAlt: "Home EV charger mounted on a white brick wall",
+    imageFlag: "Supplied EV charger photo",
+    imageWidth: 1280,
+    imageHeight: 853,
     need: "EV Charger Installation — home charging point",
     includes: [
       "Home EV charging point installation",
