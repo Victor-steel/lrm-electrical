@@ -8,8 +8,8 @@ const services = [
     description: "Sockets, switches, indoor and outdoor lighting, general installations and practical upgrades for homes across Carlisle, Cumbria and South West Scotland.",
     intro: "Whether you need one small change or a list of improvements, Lewis can look at the existing installation, explain what is involved and quote the work before it starts.",
     image: "sockets",
-    imageAlt: "Additional sockets on a kitchen wall",
-    imageFlag: "Stand-in — replace with Lewis’s domestic work",
+    imageAlt: "Hands fitting a wall socket",
+    imageFlag: "Illustrative stock image",
     need: "Domestic Electrical — sockets, switches, lighting, general installations and upgrades",
     includes: [
       "Additional or replacement sockets and switches",
@@ -33,8 +33,8 @@ const services = [
     description: "Full and partial home rewires across Carlisle, Cumbria and South West Scotland, with the scope explained and quoted before work starts.",
     intro: "A rewire is easier to plan when you know what you want to keep, move or add. Lewis can discuss the rooms involved, the existing installation and the changes you want before preparing a clear quote.",
     image: "rewire",
-    imageAlt: "Cabling during a home rewire",
-    imageFlag: "Stand-in — replace with Lewis’s rewire work",
+    imageAlt: "Electrical cables being routed into a wall during a rewire",
+    imageFlag: "Illustrative stock image",
     need: "Rewires — full or partial home rewire",
     includes: [
       "Full home rewires",
@@ -58,8 +58,8 @@ const services = [
     description: "Consumer unit replacements and upgrades for homes across Carlisle, Cumbria and South West Scotland, with the proposed work explained before it starts.",
     intro: "If the existing board is dated, damaged or no longer suits the home, Lewis can look at what is there and explain the options before quoting. A clear photo is a useful way to start.",
     image: "hero-consumer-unit",
-    imageAlt: "Consumer unit with labelled circuits",
-    imageFlag: "Stand-in — replace with Lewis’s consumer unit work",
+    imageAlt: "Older fuse box with exposed wiring",
+    imageFlag: "Illustrative stock image",
     need: "Consumer Unit Upgrades — replacement or modernisation",
     includes: [
       "Consumer unit replacements",
@@ -83,8 +83,8 @@ const services = [
     description: "Electrical inspections, testing and certification for homeowners across Carlisle, Cumbria and South West Scotland.",
     intro: "Tell Lewis what needs checking and why. He can explain the suitable next step, what the inspection involves and what information you will receive before the work begins.",
     image: "testing",
-    imageAlt: "Electrical testing equipment in use",
-    imageFlag: "Stand-in — replace with Lewis’s testing work",
+    imageAlt: "Electrician testing an electrical panel with a multimeter",
+    imageFlag: "Illustrative stock image",
     need: "Inspection & Testing — electrical inspection, testing or certification",
     includes: [
       "Electrical inspections",
@@ -108,8 +108,8 @@ const services = [
     description: "Home EV charger installation across Carlisle, Cumbria and South West Scotland, planned around your parking position and existing electrics.",
     intro: "To start a useful quote, Lewis needs to understand where the vehicle is parked, where the consumer unit sits and whether you already have a charger in mind. A few photos can help show the route.",
     image: "ev-charger",
-    imageAlt: "Wall-mounted EV charger",
-    imageFlag: "Stand-in — replace with Lewis’s EV charger work",
+    imageAlt: "Electric car charging on a residential driveway",
+    imageFlag: "Illustrative stock image",
     need: "EV Charger Installation — home charging point",
     includes: [
       "Home EV charging point installation",
@@ -162,7 +162,7 @@ const services = [
     intro: "Tell Lewis what alarms are already in the property, where they are fitted and what you want to add or change. He can explain the proposed work and provide a free quote before it starts.",
     image: "smoke-alarm",
     imageAlt: "Smoke alarm fitted to a ceiling",
-    imageFlag: "Stand-in — replace with Lewis’s alarm work",
+    imageFlag: "Illustrative stock image",
     need: "Smoke & Heat Alarms — installation or upgrade",
     includes: [
       "Smoke alarm installation",
