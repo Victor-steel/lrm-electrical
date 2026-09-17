@@ -2251,8 +2251,9 @@ input, textarea { caret-color: var(--live-bright); }
     width: min(64%, 74rem);
   }
   .hero__title {
+    width: 100%;
     max-width: none;
-    font-size: clamp(3.8rem, 5vw, 5.9rem);
+    font-size: clamp(3.6rem, 4.6vw, 5.4rem);
     line-height: 0.91;
   }
   .hero__title span,
