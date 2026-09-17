@@ -132,9 +132,12 @@ const services = [
     eyebrow: "When something electrical is not working",
     description: "Call-outs, fault finding and electrical repairs for homes across Carlisle, Cumbria and South West Scotland.",
     intro: "If a circuit, socket or light is behaving unexpectedly, explain what you can see, where it is happening and when it started. Lewis can then talk you through the next step.",
-    image: "testing",
-    imageAlt: "Electrical testing equipment used for fault finding",
-    imageFlag: "Stand-in — replace with Lewis’s fault-finding work",
+    image: "fault-finding",
+    imageAlt: "Electrician working on an external electrical enclosure at a brick home",
+    imageFlag: "LRM fault-finding call-out",
+    imagePosition: "50% 68%",
+    imageWidth: 1152,
+    imageHeight: 1536,
     need: "Fault Finding & Repairs — electrical fault at home",
     includes: [
       "Electrical fault finding",
@@ -242,7 +245,7 @@ const page = (service) => {
 
   <main id="main">
     <section class="service-hero">
-      <figure class="service-hero__media"><img src="./assets/${service.image}.jpg" srcset="./assets/${service.image}-768.jpg 768w, ./assets/${service.image}.jpg 1536w" sizes="(min-width: 48rem) 50vw, 100vw" alt="${esc(service.imageAlt)}" width="1536" height="1024" fetchpriority="high" /><figcaption class="shot__flag">${esc(service.imageFlag)}</figcaption></figure>
+      <figure class="service-hero__media"><img src="./assets/${service.image}.jpg" srcset="./assets/${service.image}-768.jpg 768w, ./assets/${service.image}.jpg ${service.imageWidth ?? 1536}w" sizes="(min-width: 48rem) 40vw, 100vw" alt="${esc(service.imageAlt)}" width="${service.imageWidth ?? 1536}" height="${service.imageHeight ?? 1024}" style="object-position: ${service.imagePosition ?? "50% 50%"};" fetchpriority="high" /><figcaption class="shot__flag">${esc(service.imageFlag)}</figcaption></figure>
       <div class="service-hero__content"><a class="service-breadcrumb" href="./index.html#services"><span aria-hidden="true">←</span> All domestic services</a><p class="service-hero__eyebrow">${esc(service.eyebrow)}</p><h1>${esc(service.title)}</h1><p class="service-hero__lede">${esc(service.description)}</p><div class="cta-row"><a class="btn btn--primary" href="#quote">Get a free quote</a><a class="btn btn--ghost" href="tel:+447526371410">Call 07526 371410</a></div><p class="service-hero__contact-line">Prefer to send a photo? <a href="https://wa.me/447526371410">WhatsApp Lewis <span aria-hidden="true">→</span></a></p></div>
     </section>
 
@@ -263,7 +266,7 @@ const page = (service) => {
       </div></section>
   </main>
   <footer class="footer"><div class="wrap"><div class="footer__grid"><div><div class="footer__brand"><img src="./assets/logo-512.png" alt="" width="30" height="30" />LRM Electrical Solutions</div><p>Domestic electrician in Carlisle covering Cumbria and South West Scotland. Power. Precision. Professional. Call Lewis directly for a free quote.</p></div><div><h2>Contact</h2><ul><li><a href="tel:+447526371410">07526 371410</a></li><li><a href="mailto:Info@lrm-electrcial-solutions.co.uk">Info@lrm-electrcial-solutions.co.uk</a></li><li><a href="https://wa.me/447526371410">WhatsApp</a></li></ul></div><div><h2>Services</h2><ul><li><a href="./index.html#services">All domestic services</a></li><li><a href="./index.html#about">About Lewis</a></li><li><a href="./index.html#contact">Contact</a></li></ul></div></div><div class="footer__bottom"><span>© LRM Electrical Solutions. Lewis Mitchinson.</span><a href="./privacy.html">Privacy</a></div></div></footer>
-  <script src="./js/site.js?v=4"></script>
+  <script src="./js/site.js?v=5"></script>
 </body>
 </html>`;
 };

@@ -460,13 +460,13 @@
         </div>
         <form class="form reveal" id="quote" data-enquiry="quote" action="mailto:Info@lrm-electrcial-solutions.co.uk" method="post">
           <h2>Request a free quote</h2>
-          <p class="form__lede">Use the form for a quick first description. Include your area, the room or circuit involved and what you want changed; Lewis will pick it up and quote before work starts.</p>
+          <p class="form__lede">Use the form for a quick first description. Include your area, choose a service if you know it, and explain what you want changed; Lewis will pick it up and quote before work starts.</p>
           <p class="form__selection" id="quote-selection" aria-live="polite" hidden></p>
           <div class="quote-steps" aria-label="How a quote works">
             <p><span class="quote-steps__node" aria-hidden="true"></span><span><strong>Tell Lewis what you need</strong><small>Include your area, the room or circuit involved, and a few details or photos.</small></span></p>
             <p><span class="quote-steps__node" aria-hidden="true"></span><span><strong>Get a free quote</strong><small>Lewis explains the proposed work and provides a quote before it starts.</small></span></p>
           </div>
-          <p class="form__prompt" id="quote-guidance"><strong>Useful details:</strong> your area, what needs doing, and what you can see now. The more context you share, the more useful the first reply.</p>
+          <p class="form__prompt" id="quote-guidance"><strong>Useful details:</strong> your area, the service if you know it, what needs doing, and what you can see now. The more context you share, the more useful the first reply.</p>
           <label for="q-name">Name
             <input type="text" name="name" id="q-name" autocomplete="name" required />
           </label>
@@ -475,6 +475,19 @@
           </label>
           <label for="q-area">Area or postcode
             <input type="text" name="area" id="q-area" autocomplete="postal-code" required placeholder="Example: Carlisle or CA3" />
+          </label>
+          <label for="q-service">Service (optional)
+            <select name="service" id="q-service">
+              <option value="">Choose a service if you know it</option>
+              <option value="Domestic Electrical">Domestic Electrical</option>
+              <option value="Full &amp; Partial Rewires">Full &amp; Partial Rewires</option>
+              <option value="Consumer Unit Upgrades">Consumer Unit Upgrades</option>
+              <option value="Inspection &amp; Testing">Inspection &amp; Testing</option>
+              <option value="EV Charger Installation">EV Charger Installation</option>
+              <option value="Fault Finding &amp; Repairs">Fault Finding &amp; Repairs</option>
+              <option value="Smoke &amp; Heat Alarms">Smoke &amp; Heat Alarms</option>
+              <option value="Not sure yet">Not sure yet</option>
+            </select>
           </label>
           <label for="q-email">Email (optional)
             <input type="email" name="email" id="q-email" autocomplete="email" inputmode="email" />
@@ -525,6 +538,6 @@
     </div>
   </footer>
 
-  <script src="./js/site.js?v=4"></script>
+  <script src="./js/site.js?v=5"></script>
 </body>
 </html>

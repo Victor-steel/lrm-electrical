@@ -71,6 +71,7 @@
     const name = document.getElementById("q-name").value.trim();
     const phone = document.getElementById("q-phone").value.trim();
     const area = document.getElementById("q-area")?.value.trim() || "";
+    const service = document.getElementById("q-service")?.value.trim() || "";
     const email = document.getElementById("q-email").value.trim();
     const need = document.getElementById("q-need").value.trim();
     const body = [
@@ -79,6 +80,7 @@
       "Name: " + name,
       "Phone: " + phone,
       "Area / postcode: " + area,
+      ...(service ? ["Service: " + service] : []),
       ...(email ? ["Email: " + email] : []),
       "",
       "What I need:",
