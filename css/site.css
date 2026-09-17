@@ -667,7 +667,8 @@ input, textarea { caret-color: var(--live-bright); }
 /* —— Services (circuit board) —— */
 .board {
   position: relative;
-  margin-top: 2.5rem;
+  width: min(100%, 68rem);
+  margin: 2.25rem auto 0;
   padding-left: 1.15rem;
 }
 .board::before {
@@ -836,41 +837,41 @@ input, textarea { caret-color: var(--live-bright); }
 .circuit--compact {
   min-width: 0;
   gap: clamp(1rem, 2.2vw, 1.45rem);
-  padding-block: clamp(1.3rem, 2.5vw, 1.7rem);
+  padding-block: clamp(1.5rem, 2.8vw, 1.9rem);
 }
 .circuit--compact .circuit__photo {
-  height: clamp(10rem, 32vw, 12rem);
+  height: clamp(12rem, 48vw, 14rem);
   min-height: 0;
   align-self: start;
 }
 .circuit--compact .circuit__copy h3 {
-  margin-bottom: 0.35rem;
-  font-size: clamp(1.22rem, 2.45vw, 1.68rem);
+  margin-bottom: 0.45rem;
+  font-size: clamp(1.28rem, 2.45vw, 1.72rem);
 }
 .circuit--compact .circuit__copy > p {
   max-width: 40ch;
-  margin-bottom: 0.25rem;
+  margin-bottom: 0.4rem;
 }
 .circuit--compact .circuit__copy .btn {
-  min-height: 2.45rem;
-  margin-top: 0.45rem;
-  padding: 0.45rem 0.9rem;
-  font-size: 0.74rem;
+  min-height: 2.75rem;
+  margin-top: 0.55rem;
+  padding: 0.58rem 1.05rem;
+  font-size: 0.78rem;
 }
 
 @media (min-width: 48rem) {
   .circuit--compact {
-    grid-template-columns: 1.15fr 0.95fr;
+    grid-template-columns: 1.08fr 0.92fr;
     gap: clamp(1.2rem, 2.3vw, 1.6rem);
-    padding-block: clamp(1.4rem, 2.35vw, 1.8rem);
+    padding-block: clamp(1.6rem, 2.4vw, 2rem);
   }
   .circuit--compact .circuit__photo {
-    height: clamp(11rem, 18vw, 13rem);
+    height: clamp(13rem, 17vw, 15rem);
     align-self: center;
   }
   /* Alternate the reading direction so the service rail steps diagonally. */
   .board > .circuit--compact:nth-child(even) {
-    grid-template-columns: 0.95fr 1.15fr;
+    grid-template-columns: 0.92fr 1.08fr;
     transform: translateX(clamp(0.35rem, 1.4vw, 1rem));
   }
   .board > .circuit--compact:nth-child(even) .circuit__photo { order: 2; }
