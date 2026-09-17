@@ -27,7 +27,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&amp;family=Outfit:wght@600;700;800&amp;family=Source+Sans+3:ital,wght@0,400;0,600;0,700;1,400&amp;display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="./css/site.css?v=34" />
+  <link rel="stylesheet" href="./css/site.css?v=35" />
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -167,34 +167,48 @@
     <section class="hero" id="top" aria-label="Introduction">
       <div class="hero__media">
         <div class="hero__shade"></div>
-        <svg class="hero__traces" viewBox="0 0 1200 800" preserveAspectRatio="xMidYMid slice" fill="none" aria-hidden="true">
-          <path class="hero__pulse" d="M-80 110 H100 L155 55 H380 L435 110 H650 L705 55 H930 L985 110 H1280" stroke="#1c7cc9" stroke-width="1.25" opacity="0.48"/>
-          <path class="hero__pulse hero__pulse--reverse" d="M-80 220 H190 L245 275 H470 L525 220 H770 L825 275 H1060 L1115 220 H1280" stroke="#4aa8f0" stroke-width="1.05" opacity="0.28"/>
-          <path class="hero__pulse hero__pulse--slow" d="M-80 355 H80 L135 300 H320 L375 355 H560 L615 420 H820 L875 355 H1080 L1135 300 H1280" stroke="#1c7cc9" stroke-width="1.15" opacity="0.38"/>
-          <path class="hero__pulse hero__pulse--reverse hero__pulse--slow" d="M-80 500 H160 L215 555 H405 L460 500 H680 L735 445 H940 L995 500 H1280" stroke="#1c7cc9" stroke-width="1.05" opacity="0.30"/>
-          <path class="hero__pulse" d="M-80 670 H120 L175 615 H350 L405 670 H590 L645 735 H860 L915 670 H1120 L1175 615 H1280" stroke="#4aa8f0" stroke-width="1.15" opacity="0.32"/>
-          <path class="hero__pulse hero__pulse--slow" d="M80 840 V700 L140 640 V470 L80 410 V250 L140 190 V-40" stroke="#1c7cc9" stroke-width="0.9" opacity="0.22"/>
-          <path class="hero__pulse hero__pulse--reverse" d="M1100 840 V710 L1040 650 V500 L1100 440 V280 L1040 220 V-40" stroke="#1c7cc9" stroke-width="0.9" opacity="0.22"/>
-          <circle cx="155" cy="55" r="3.6" stroke="#4aa8f0" stroke-width="1.5"/>
-          <circle cx="435" cy="110" r="3.6" stroke="#4aa8f0" stroke-width="1.5"/>
-          <circle cx="245" cy="275" r="3.2" stroke="#4aa8f0" stroke-width="1.35"/>
-          <circle cx="525" cy="220" r="3.2" stroke="#4aa8f0" stroke-width="1.35"/>
-          <circle cx="615" cy="420" r="3.6" stroke="#4aa8f0" stroke-width="1.5"/>
-          <circle cx="735" cy="445" r="3.2" stroke="#4aa8f0" stroke-width="1.35"/>
-          <circle cx="645" cy="735" r="3.6" stroke="#4aa8f0" stroke-width="1.5"/>
-          <circle cx="140" cy="640" r="3.2" stroke="#4aa8f0" stroke-width="1.35"/>
-          <circle cx="1040" cy="650" r="3.2" stroke="#4aa8f0" stroke-width="1.35"/>
+        <svg class="hero__traces" viewBox="0 0 1600 640" preserveAspectRatio="xMidYMid slice" fill="none" aria-hidden="true">
+          <g class="hero__trace-map">
+            <path d="M-80 92 H190 L246 148 H510 L566 92 H850 L906 148 H1214 L1270 92 H1680"/>
+            <path d="M-80 204 H130 L186 148 H410 L466 204 H730 L786 260 H1070 L1126 204 H1390 L1446 148 H1680"/>
+            <path d="M-80 330 H260 L316 274 H590 L646 330 H910 L966 386 H1250 L1306 330 H1680"/>
+            <path d="M-80 470 H118 L174 526 H456 L512 470 H776 L832 414 H1110 L1166 470 H1450 L1506 526 H1680"/>
+            <path d="M-80 582 H230 L286 526 H610 L666 582 H978 L1034 526 H1320 L1376 582 H1680"/>
+            <path class="hero__trace--detail" d="M962 -50 V86 L1018 142 V292 L962 348 V510 L1018 566 V690"/>
+            <path class="hero__trace--detail" d="M1218 -50 V116 L1162 172 V314 L1218 370 V520 L1162 576 V690"/>
+            <path class="hero__trace--detail" d="M1462 -50 V72 L1518 128 V282 L1462 338 V488 L1518 544 V690"/>
+            <path class="hero__trace--detail" d="M680 -50 V78 L736 134 V246 L680 302"/>
+          </g>
+          <g class="hero__pulse-map">
+            <path class="hero__pulse" d="M-80 92 H190 L246 148 H510 L566 92 H850 L906 148 H1214 L1270 92 H1680"/>
+            <path class="hero__pulse hero__pulse--slow" d="M-80 204 H130 L186 148 H410 L466 204 H730 L786 260 H1070 L1126 204 H1390 L1446 148 H1680"/>
+            <path class="hero__pulse hero__pulse--reverse" d="M-80 330 H260 L316 274 H590 L646 330 H910 L966 386 H1250 L1306 330 H1680"/>
+            <path class="hero__pulse hero__pulse--slow hero__pulse--reverse" d="M-80 470 H118 L174 526 H456 L512 470 H776 L832 414 H1110 L1166 470 H1450 L1506 526 H1680"/>
+            <path class="hero__pulse hero__pulse--drift" d="M962 -50 V86 L1018 142 V292 L962 348 V510 L1018 566 V690"/>
+          </g>
+          <g class="hero__nodes">
+            <circle class="hero__node hero__node--live" cx="246" cy="148" r="4"/>
+            <circle class="hero__node" cx="566" cy="92" r="3.5"/>
+            <circle class="hero__node hero__node--live" cx="786" cy="260" r="4"/>
+            <circle class="hero__node hero__node--detail" cx="1018" cy="142" r="3.5"/>
+            <circle class="hero__node hero__node--live" cx="1126" cy="204" r="4"/>
+            <circle class="hero__node hero__node--detail" cx="1218" cy="370" r="3.5"/>
+            <circle class="hero__node hero__node--live" cx="1306" cy="330" r="4"/>
+            <circle class="hero__node hero__node--detail" cx="1518" cy="128" r="3.5"/>
+            <circle class="hero__node hero__node--live" cx="1166" cy="470" r="4"/>
+            <circle class="hero__node hero__node--detail" cx="1376" cy="582" r="3.5"/>
+            <circle class="hero__node" cx="666" cy="582" r="3.5"/>
+          </g>
         </svg>
       </div>
       <div class="hero__content">
-        <img class="hero__logo" src="./assets/logo-512.png" alt="LRM Electrical Solutions" width="280" height="280" />
         <p class="hero__mark">
           <svg class="zig" aria-hidden="true"><use href="#zig"/></svg>
           Power. Precision. Professional.
         </p>
-        <h1 class="hero__title">Electrician in <em>Carlisle &amp; Cumbria</em></h1>
+        <h1 class="hero__title"><span>Electrician in</span><em>Carlisle &amp; Cumbria</em></h1>
         <p class="hero__lede">
-          Domestic electrical work across Carlisle, Cumbria and South West Scotland. From a single socket or light to a full rewire, Lewis explains the job clearly, quotes before work starts and leaves your home tidy.
+          Reliable domestic electrical work across Carlisle, Cumbria and South West Scotland. From small repairs to full rewires, you’ll get clear advice, upfront pricing and tidy, professional workmanship.
         </p>
         <div class="cta-row">
           <a class="btn btn--primary" href="#quote">Get a free quote</a>
