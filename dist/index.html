@@ -28,7 +28,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&amp;family=Outfit:wght@600;700;800&amp;family=Source+Sans+3:ital,wght@0,400;0,600;0,700;1,400&amp;display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="./css/site.css?v=30" />
+  <link rel="stylesheet" href="./css/site.css?v=31" />
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -212,6 +212,7 @@
           <a class="btn btn--primary" href="#quote">Get a free quote</a>
           <a class="btn btn--ghost" href="tel:+447526371410">Call 07526 371410</a>
         </div>
+        <p class="hero__contact-line">Prefer to send a photo? <a href="https://wa.me/447526371410">WhatsApp Lewis <span aria-hidden="true">→</span></a></p>
       </div>
     </section>
 
@@ -301,7 +302,7 @@
                   Domestic Electrical
                 </h3>
                 <p>Sockets, switches, lighting and practical electrical upgrades for everyday life at home.</p>
-                <a class="btn btn--primary" href="./domestic-electrical.html">View this service</a>
+                <a class="btn btn--primary" href="./domestic-electrical.html">See service &amp; quote</a>
               </div>
             </article>
 
@@ -318,7 +319,7 @@
                   Full &amp; Partial Rewires
                 </h3>
                 <p>Full or partial rewires planned around your home and the changes you want to make.</p>
-                <a class="btn btn--primary" href="./rewires.html">View this service</a>
+                <a class="btn btn--primary" href="./rewires.html">See service &amp; quote</a>
               </div>
             </article>
 
@@ -336,7 +337,7 @@
                     EV Charger Installation
                   </h3>
                   <p>A home charging point planned around where you park and how your property is wired.</p>
-                  <a class="btn btn--primary" href="./ev-charger-installation.html">View this service</a>
+                  <a class="btn btn--primary" href="./ev-charger-installation.html">See service &amp; quote</a>
                 </div>
               </article>
               <article class="circuit circuit--compact">
@@ -352,7 +353,7 @@
                     Consumer Unit Upgrades
                   </h3>
                   <p>Replace or modernise an older board with the work explained before it starts.</p>
-                  <a class="btn btn--primary" href="./consumer-unit-upgrades.html">View this service</a>
+                  <a class="btn btn--primary" href="./consumer-unit-upgrades.html">See service &amp; quote</a>
                 </div>
               </article>
             </div>
@@ -387,7 +388,7 @@
             </div>
             <div class="service-prompt__actions">
               <a class="btn btn--primary" href="tel:+447526371410">Call Lewis · 07526 371410</a>
-              <a class="btn btn--ghost-ink" href="#quote" data-need="Fault Finding &amp; Repairs — diagnosing and repairing electrical faults">Request a quote</a>
+              <a class="btn btn--ghost-ink" href="#quote" data-need="Fault Finding &amp; Repairs — diagnosing and repairing electrical faults">Start a quote</a>
             </div>
           </aside>
         </div>
@@ -706,13 +707,16 @@
           <label for="q-phone">Phone
             <input type="tel" name="phone" id="q-phone" autocomplete="tel" inputmode="tel" required />
           </label>
+          <label for="q-area">Area or postcode
+            <input type="text" name="area" id="q-area" autocomplete="postal-code" required placeholder="Example: Carlisle or CA3" />
+          </label>
           <label for="q-email">Email (optional)
             <input type="email" name="email" id="q-email" autocomplete="email" inputmode="email" />
           </label>
           <label for="q-need">What do you need?
             <textarea name="need" id="q-need" required aria-describedby="quote-guidance" placeholder="Example: two extra sockets in the kitchen, or a consumer unit upgrade in Carlisle…"></textarea>
           </label>
-          <button class="btn btn--primary" type="submit">Continue to email</button>
+          <button class="btn btn--primary" type="submit">Send quote request by email</button>
           <p class="form__alternate">Prefer to message or share photos? <a href="https://wa.me/447526371410">Open WhatsApp with Lewis</a>.</p>
           <p class="form__note">No website account is needed. Your email app opens with the details filled in; review them there and send to Lewis. See the <a href="./privacy.html">privacy note</a>.</p>
         </form>
@@ -755,6 +759,6 @@
     </div>
   </footer>
 
-  <script src="./js/site.js?v=3"></script>
+  <script src="./js/site.js?v=4"></script>
 </body>
 </html>
