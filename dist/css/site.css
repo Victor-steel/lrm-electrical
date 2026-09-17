@@ -821,10 +821,13 @@ input, textarea { caret-color: var(--live-bright); }
     height: clamp(11rem, 18vw, 13rem);
     align-self: center;
   }
-  /* A small step keeps the circuit rail lively without changing the reading order. */
+  /* Alternate the reading direction so the service rail steps diagonally. */
   .board > .circuit--compact:nth-child(even) {
+    grid-template-columns: 0.95fr 1.15fr;
     transform: translateX(clamp(0.35rem, 1.4vw, 1rem));
   }
+  .board > .circuit--compact:nth-child(even) .circuit__photo { order: 2; }
+  .board > .circuit--compact:nth-child(even) .circuit__copy { order: 1; }
 }
 
 .why-list {
