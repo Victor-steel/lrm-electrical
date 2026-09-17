@@ -85,8 +85,10 @@ const services = [
     description: "Electrical inspections, testing and certification for homeowners across Carlisle, Cumbria and South West Scotland.",
     intro: "Tell Lewis what needs checking and why. He can explain the suitable next step, what the inspection involves and what information you will receive before the work begins.",
     image: "testing",
-    imageAlt: "Electrician testing an electrical panel with a multimeter",
+    imageAlt: "Electrical installation testing instrument on a workbench",
     imageFlag: "Illustrative stock image",
+    imageWidth: 800,
+    imageHeight: 450,
     need: "Inspection & Testing — electrical inspection, testing or certification",
     includes: [
       "Electrical inspections",
