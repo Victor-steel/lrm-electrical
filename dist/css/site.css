@@ -571,6 +571,19 @@ input, textarea { caret-color: var(--live-bright); }
 
 .section__head { max-width: 46rem; }
 
+.local-work { background: var(--neutral); }
+.local-work__eyebrow {
+  margin: 0 0 0.75rem;
+  color: var(--live-ink);
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+.services-section { background: var(--plate); }
+.services-section__head { margin-bottom: 0.25rem; }
+.services-section .circuit::before { background: var(--plate); }
+
 .services-intro {
   display: grid;
   gap: 1.5rem;
