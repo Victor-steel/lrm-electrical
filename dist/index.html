@@ -27,7 +27,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&amp;family=Outfit:wght@600;700;800&amp;family=Source+Sans+3:ital,wght@0,400;0,600;0,700;1,400&amp;display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="./css/site.css?v=44" />
+  <link rel="stylesheet" href="./css/site.css?v=45" />
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -493,15 +493,35 @@
 
     <section class="contact" id="contact">
       <div class="contact__traces" aria-hidden="true">
-        <svg width="100%" height="100%" viewBox="0 0 1200 520" preserveAspectRatio="none" fill="none">
-          <path d="M0 280 H280 L340 220 H540 L600 280 H880 L940 220 H1200" stroke="#1c7cc9" stroke-width="1.2" opacity="0.4"/>
-          <circle cx="280" cy="280" r="4" stroke="#4aa8f0" stroke-width="1.5"/>
-          <circle cx="540" cy="220" r="4" stroke="#4aa8f0" stroke-width="1.5"/>
-          <circle cx="880" cy="280" r="4" stroke="#4aa8f0" stroke-width="1.5"/>
+        <svg viewBox="0 0 1600 760" preserveAspectRatio="xMidYMid slice" fill="none">
+          <g class="hero__trace-map">
+            <path d="M-80 138 H230 L292 200 H650 L710 260 H1040 L1104 196 H1680"/>
+            <path class="hero__trace--detail" d="M-60 570 H238 L308 500 H610 L674 564 H972 L1040 496 H1660"/>
+            <path d="M410 -80 V110 L350 170 V356 L414 420 V840"/>
+            <path class="hero__trace--detail" d="M1260 -80 V134 L1198 196 V376 L1262 440 V840"/>
+          </g>
+          <g>
+            <path class="hero__pulse" d="M-80 138 H230 L292 200 H650 L710 260 H1040 L1104 196 H1680"/>
+            <path class="hero__pulse hero__pulse--slow hero__pulse--reverse" d="M-60 570 H238 L308 500 H610 L674 564 H972 L1040 496 H1660"/>
+            <path class="hero__pulse hero__pulse--drift" d="M410 -80 V110 L350 170 V356 L414 420 V840"/>
+            <path class="hero__pulse hero__pulse--slow" d="M1260 -80 V134 L1198 196 V376 L1262 440 V840"/>
+          </g>
+          <g>
+            <circle class="hero__node hero__node--live" cx="292" cy="200" r="4"/>
+            <circle class="hero__node" cx="710" cy="260" r="4"/>
+            <circle class="hero__node hero__node--live" cx="1104" cy="196" r="4"/>
+            <circle class="hero__node hero__node--live hero__node--detail" cx="308" cy="500" r="4"/>
+            <circle class="hero__node hero__node--detail" cx="674" cy="564" r="4"/>
+            <circle class="hero__node hero__node--live hero__node--detail" cx="1040" cy="496" r="4"/>
+            <circle class="hero__node" cx="350" cy="170" r="4"/>
+            <circle class="hero__node hero__node--live" cx="414" cy="420" r="4"/>
+            <circle class="hero__node hero__node--live hero__node--detail" cx="1198" cy="196" r="4"/>
+            <circle class="hero__node hero__node--detail" cx="1262" cy="440" r="4"/>
+          </g>
         </svg>
       </div>
       <div class="wrap contact__inner">
-        <div class="reveal">
+        <div class="contact__copy reveal">
           <h2 class="section__title">Tell Lewis about the job</h2>
           <p class="section__lede">Share what you need, where the property is and anything useful about the existing installation. Lewis will reply directly, explain the next step and provide a free, no-obligation quote before work starts. If you are unsure what the job is called, simply describe what you can see.</p>
           <div class="divider" aria-hidden="true">
@@ -519,42 +539,39 @@
         </div>
         <form class="form reveal" id="quote" data-enquiry="quote" action="mailto:Info@lrm-electrcial-solutions.co.uk" method="post">
           <h2>Request a free quote</h2>
-          <p class="form__lede">Share a few details about the property and the job. Lewis will receive the enquiry directly and come back to you about the next step.</p>
+          <p class="form__lede" id="quote-guidance">Share a few details below. Lewis will receive the enquiry directly and come back to you about the next step.</p>
           <p class="form__selection" id="quote-selection" aria-live="polite" hidden></p>
-          <div class="quote-steps" aria-label="How a quote works">
-            <p><span class="quote-steps__node" aria-hidden="true"></span><span><strong>Describe the job</strong><small>Include your area, the room or circuit involved and what you want changed.</small></span></p>
-            <p><span class="quote-steps__node" aria-hidden="true"></span><span><strong>Hear back from Lewis</strong><small>Lewis explains the next step and provides a free quote before work starts.</small></span></p>
-          </div>
-          <p class="form__prompt" id="quote-guidance"><strong>Useful details:</strong> your area, the service if you know it, what needs doing and any visible issue. More context makes the first reply more useful.</p>
           <label class="form__honeypot" aria-hidden="true">Website<input type="text" name="website" tabindex="-1" autocomplete="off" /></label>
-          <label for="q-name">Name
-            <input type="text" name="name" id="q-name" autocomplete="name" required />
-          </label>
-          <label for="q-phone">Phone
-            <input type="tel" name="phone" id="q-phone" autocomplete="tel" inputmode="tel" required />
-          </label>
-          <label for="q-area">Area or postcode
-            <input type="text" name="area" id="q-area" autocomplete="postal-code" required placeholder="Example: Carlisle or CA3" />
-          </label>
-          <label for="q-service">Service (optional)
-            <select name="service" id="q-service">
-              <option value="">Choose a service if you know it</option>
-              <option value="Domestic Electrical">Domestic Electrical</option>
-              <option value="Full &amp; Partial Rewires">Full &amp; Partial Rewires</option>
-              <option value="Consumer Unit Upgrades">Consumer Unit Upgrades</option>
-              <option value="Inspection &amp; Testing">Inspection &amp; Testing</option>
-              <option value="EV Charger Installation">EV Charger Installation</option>
-              <option value="Fault Finding &amp; Repairs">Fault Finding &amp; Repairs</option>
-              <option value="Smoke &amp; Heat Alarms">Smoke &amp; Heat Alarms</option>
-              <option value="Not sure yet">Not sure yet</option>
-            </select>
-          </label>
-          <label for="q-email">Email <span>(optional)</span>
-            <input type="email" name="email" id="q-email" autocomplete="email" inputmode="email" />
-          </label>
-          <label for="q-need">What do you need?
-            <textarea name="need" id="q-need" required aria-describedby="quote-guidance" placeholder="Example: two extra sockets in the kitchen, or a consumer unit upgrade in Carlisle…"></textarea>
-          </label>
+          <div class="form__fields">
+            <label for="q-name">Name
+              <input type="text" name="name" id="q-name" autocomplete="name" required />
+            </label>
+            <label for="q-phone">Phone
+              <input type="tel" name="phone" id="q-phone" autocomplete="tel" inputmode="tel" required />
+            </label>
+            <label for="q-area">Area or postcode
+              <input type="text" name="area" id="q-area" autocomplete="postal-code" required placeholder="Example: Carlisle or CA3" />
+            </label>
+            <label for="q-service">Service <span>(optional)</span>
+              <select name="service" id="q-service">
+                <option value="">Choose a service if you know it</option>
+                <option value="Domestic Electrical">Domestic Electrical</option>
+                <option value="Full &amp; Partial Rewires">Full &amp; Partial Rewires</option>
+                <option value="Consumer Unit Upgrades">Consumer Unit Upgrades</option>
+                <option value="Inspection &amp; Testing">Inspection &amp; Testing</option>
+                <option value="EV Charger Installation">EV Charger Installation</option>
+                <option value="Fault Finding &amp; Repairs">Fault Finding &amp; Repairs</option>
+                <option value="Smoke &amp; Heat Alarms">Smoke &amp; Heat Alarms</option>
+                <option value="Not sure yet">Not sure yet</option>
+              </select>
+            </label>
+            <label class="form__field--wide" for="q-email">Email <span>(optional)</span>
+              <input type="email" name="email" id="q-email" autocomplete="email" inputmode="email" />
+            </label>
+            <label class="form__field--wide" for="q-need">What do you need?
+              <textarea name="need" id="q-need" required aria-describedby="quote-guidance" placeholder="Example: two extra sockets in the kitchen, or a consumer unit upgrade in Carlisle…"></textarea>
+            </label>
+          </div>
           <div class="form__status" id="quote-status" aria-live="polite" tabindex="-1" hidden></div>
           <button class="btn btn--primary" type="submit"><span>Send quote request</span></button>
           <p class="form__alternate">Want to share photos? <a href="https://wa.me/447526371410">Message Lewis on WhatsApp</a>.</p>
