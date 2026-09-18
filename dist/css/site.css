@@ -1459,17 +1459,22 @@ input, textarea { caret-color: var(--live-bright); }
 .about.about--compact {
   display: grid;
   grid-template-columns: minmax(0, 1fr);
-  gap: 2rem;
-  align-items: center;
-  max-width: 66rem;
+  gap: 0;
+  align-items: stretch;
+  max-width: none;
+  border-top: 1px solid var(--hairline);
+  border-bottom: 1px solid var(--hairline);
 }
 .about--compact .about__copy {
-  max-width: 48rem;
+  max-width: none;
+  padding: 2.25rem 0;
 }
 @media (min-width: 48rem) {
   .about.about--compact {
-    grid-template-columns: minmax(15rem, 0.78fr) minmax(0, 1.22fr);
-    gap: clamp(3rem, 7vw, 6rem);
+    grid-template-columns: minmax(0, 1.28fr) minmax(18rem, 0.72fr);
+  }
+  .about--compact .about__copy {
+    padding: clamp(2.5rem, 5vw, 4rem) clamp(3rem, 7vw, 6rem) clamp(2.5rem, 5vw, 4rem) 0;
   }
 }
 .about__eyebrow {
@@ -1496,7 +1501,7 @@ input, textarea { caret-color: var(--live-bright); }
   letter-spacing: -0.02em;
   text-transform: uppercase;
   color: var(--ink);
-  max-width: 13ch;
+  max-width: 18ch;
 }
 .about__title em {
   font-style: normal;
@@ -1518,80 +1523,76 @@ input, textarea { caret-color: var(--live-bright); }
 
 .about__proof {
   position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
   min-width: 0;
-  padding: 1.15rem 0 1.25rem clamp(1.25rem, 2.4vw, 2rem);
-  border-top: 1px solid var(--hairline);
-  border-bottom: 1px solid var(--hairline);
-  border-left: 1.5px solid var(--live);
+  padding: clamp(1.8rem, 4vw, 3rem);
+  border-top: 2px solid var(--live);
+  background: var(--earth);
+  color: #fff;
 }
 .about__proof::before {
   content: "";
   position: absolute;
-  top: 0.85rem;
-  left: -0.27rem;
+  top: -0.32rem;
+  left: clamp(1.8rem, 4vw, 3rem);
   width: 0.5rem;
   height: 0.5rem;
   border: 1.5px solid var(--live);
   border-radius: 50%;
-  background: var(--neutral);
+  background: var(--earth);
 }
 .about__proof-label {
   margin: 0;
-  color: var(--live-ink);
+  color: var(--live-bright);
   font-family: var(--font-mono);
   font-size: 0.7rem;
   letter-spacing: 0.16em;
   text-transform: uppercase;
 }
-.about__proof .about__creed {
-  margin: 0.9rem 0 0;
-  padding: 0;
-  max-width: 24ch;
-}
-.about__proof .about__creed::before,
-.about__proof .about__creed::after {
-  display: none;
-}
-
-.about__creed {
+.about__expectations {
   position: relative;
   display: grid;
-  gap: 0.22rem;
-  margin: 0.95rem 0 1.05rem;
-  padding: 0.15rem 0 0.15rem 1.2rem;
-  border: 0;
-  quotes: none;
-  min-width: 0;
-  max-width: 36ch;
+  gap: 0;
+  margin: 1.15rem 0 0;
+  padding: 0;
+  list-style: none;
 }
-.about__creed::before {
+.about__expectations::before {
   content: "";
   position: absolute;
-  top: 0.35rem;
-  bottom: 0.35rem;
-  left: 0;
-  width: 1.5px;
-  background: var(--live);
+  top: 0.85rem;
+  bottom: 0.85rem;
+  left: 0.27rem;
+  width: 1px;
+  background: rgba(74, 168, 240, 0.38);
 }
-.about__creed::after {
-  content: "";
-  position: absolute;
-  top: 0;
-  left: -0.22rem;
+.about__expectations li {
+  position: relative;
+  z-index: 1;
+  display: grid;
+  grid-template-columns: 0.6rem minmax(0, 1fr);
+  gap: 0.8rem;
+  align-items: center;
+  padding: 0.58rem 0;
+}
+.about__expectation-node {
+  display: block;
   width: 0.5rem;
   height: 0.5rem;
   border: 1.5px solid var(--live);
   border-radius: 50%;
-  background: var(--neutral);
+  background: var(--earth);
 }
-.about__creed span {
+.about__expectations strong {
   font-family: var(--font-display);
-  font-size: clamp(0.98rem, 2.1vw, 1.12rem);
+  font-size: clamp(0.95rem, 1.5vw, 1.08rem);
   font-weight: 700;
-  letter-spacing: 0.03em;
+  letter-spacing: 0.025em;
   text-transform: uppercase;
-  color: var(--ink);
-  line-height: 1.28;
+  color: #fff;
+  line-height: 1.25;
 }
 
 .spec {
@@ -2140,7 +2141,7 @@ input, textarea { caret-color: var(--live-bright); }
     gap: 0.16rem;
     padding: 0.58rem 0;
   }
-  .about__title { max-width: 14ch; }
+  .about__title { max-width: 18ch; }
   .about__lede { padding-right: 0.75rem; }
   .about__creds {
     display: grid;
