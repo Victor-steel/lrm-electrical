@@ -1459,30 +1459,17 @@ input, textarea { caret-color: var(--live-bright); }
 .about.about--compact {
   display: grid;
   grid-template-columns: minmax(0, 1fr);
-  gap: 1.5rem;
+  gap: 2rem;
   align-items: center;
-  max-width: 64rem;
-}
-.about__logo {
-  display: block;
-  width: clamp(8.25rem, 30vw, 10.5rem);
-  height: auto;
-  border: 1px solid var(--hairline);
-  border-radius: 50%;
-  justify-self: center;
+  max-width: 66rem;
 }
 .about--compact .about__copy {
   max-width: 48rem;
 }
 @media (min-width: 48rem) {
   .about.about--compact {
-    grid-template-columns: clamp(10.5rem, 18vw, 13.5rem) minmax(0, 1fr);
-    gap: clamp(2.5rem, 6vw, 5rem);
-  }
-  .about__logo {
-    width: 100%;
-    max-width: 13.5rem;
-    justify-self: start;
+    grid-template-columns: minmax(15rem, 0.78fr) minmax(0, 1.22fr);
+    gap: clamp(3rem, 7vw, 6rem);
   }
 }
 .about__eyebrow {
