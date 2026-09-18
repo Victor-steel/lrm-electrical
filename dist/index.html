@@ -27,7 +27,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&amp;family=Outfit:wght@600;700;800&amp;family=Source+Sans+3:ital,wght@0,400;0,600;0,700;1,400&amp;display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="./css/site.css?v=48" />
+  <link rel="stylesheet" href="./css/site.css?v=49" />
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -168,6 +168,7 @@
       <div class="hero__media">
         <div class="hero__shade"></div>
         <svg class="hero__traces" viewBox="0 0 1600 640" preserveAspectRatio="xMidYMid slice" fill="none" aria-hidden="true">
+          <g id="hero-circuit-map">
           <g class="hero__trace-map">
             <path d="M-80 92 H190 L246 148 H510 L566 92 H850 L906 148 H1214 L1270 92 H1680"/>
             <path d="M-80 204 H130 L186 148 H410 L466 204 H730 L786 260 H1070 L1126 204 H1390 L1446 148 H1680"/>
@@ -198,6 +199,7 @@
             <circle class="hero__node hero__node--live" cx="1166" cy="470" r="4"/>
             <circle class="hero__node hero__node--detail" cx="1376" cy="582" r="3.5"/>
             <circle class="hero__node" cx="666" cy="582" r="3.5"/>
+          </g>
           </g>
         </svg>
       </div>
@@ -492,31 +494,9 @@
 
     <section class="contact" id="contact">
       <div class="contact__traces" aria-hidden="true">
-        <svg viewBox="0 0 1600 760" preserveAspectRatio="xMidYMid slice" fill="none">
-          <g class="hero__trace-map">
-            <path d="M-80 138 H230 L292 200 H650 L710 260 H1040 L1104 196 H1680"/>
-            <path class="hero__trace--detail" d="M-60 570 H238 L308 500 H610 L674 564 H972 L1040 496 H1660"/>
-            <path d="M410 -80 V110 L350 170 V356 L414 420 V840"/>
-            <path class="hero__trace--detail" d="M1260 -80 V134 L1198 196 V376 L1262 440 V840"/>
-          </g>
-          <g>
-            <path class="hero__pulse" d="M-80 138 H230 L292 200 H650 L710 260 H1040 L1104 196 H1680"/>
-            <path class="hero__pulse hero__pulse--slow hero__pulse--reverse" d="M-60 570 H238 L308 500 H610 L674 564 H972 L1040 496 H1660"/>
-            <path class="hero__pulse hero__pulse--drift" d="M410 -80 V110 L350 170 V356 L414 420 V840"/>
-            <path class="hero__pulse hero__pulse--slow" d="M1260 -80 V134 L1198 196 V376 L1262 440 V840"/>
-          </g>
-          <g class="contact__nodes">
-            <circle class="hero__node hero__node--live" cx="292" cy="200" r="3"/>
-            <circle class="hero__node" cx="710" cy="260" r="2.6"/>
-            <circle class="hero__node hero__node--live" cx="1104" cy="196" r="3"/>
-            <circle class="hero__node hero__node--live hero__node--detail" cx="308" cy="500" r="3"/>
-            <circle class="hero__node hero__node--detail" cx="674" cy="564" r="2.6"/>
-            <circle class="hero__node hero__node--live hero__node--detail" cx="1040" cy="496" r="3"/>
-            <circle class="hero__node" cx="350" cy="170" r="2.6"/>
-            <circle class="hero__node hero__node--live" cx="414" cy="420" r="3"/>
-            <circle class="hero__node hero__node--live hero__node--detail" cx="1198" cy="196" r="3"/>
-            <circle class="hero__node hero__node--detail" cx="1262" cy="440" r="2.6"/>
-          </g>
+        <svg viewBox="0 0 1600 1280" preserveAspectRatio="xMidYMid slice" fill="none">
+          <use href="#hero-circuit-map"/>
+          <use href="#hero-circuit-map" transform="translate(0 640)"/>
         </svg>
       </div>
       <div class="wrap contact__inner">
