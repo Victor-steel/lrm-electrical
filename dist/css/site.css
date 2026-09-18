@@ -1471,10 +1471,10 @@ input, textarea { caret-color: var(--live-bright); }
 }
 @media (min-width: 48rem) {
   .about.about--compact {
-    grid-template-columns: minmax(0, 1.28fr) minmax(18rem, 0.72fr);
+    grid-template-columns: minmax(0, 1.15fr) minmax(19rem, 0.85fr);
   }
   .about--compact .about__copy {
-    padding: clamp(2.5rem, 5vw, 4rem) clamp(3rem, 7vw, 6rem) clamp(2.5rem, 5vw, 4rem) 0;
+    padding: clamp(2.5rem, 5vw, 4rem) clamp(2.5rem, 5vw, 4.5rem) clamp(2.5rem, 5vw, 4rem) 0;
   }
 }
 .about__eyebrow {
@@ -1529,8 +1529,8 @@ input, textarea { caret-color: var(--live-bright); }
   min-width: 0;
   padding: clamp(1.8rem, 4vw, 3rem);
   border-top: 2px solid var(--live);
-  background: var(--earth);
-  color: #fff;
+  background: transparent;
+  color: var(--ink);
 }
 .about__proof::before {
   content: "";
@@ -1541,11 +1541,11 @@ input, textarea { caret-color: var(--live-bright); }
   height: 0.5rem;
   border: 1.5px solid var(--live);
   border-radius: 50%;
-  background: var(--earth);
+  background: var(--neutral);
 }
 .about__proof-label {
   margin: 0;
-  color: var(--live-bright);
+  color: var(--live-ink);
   font-family: var(--font-mono);
   font-size: 0.7rem;
   letter-spacing: 0.16em;
@@ -1583,7 +1583,7 @@ input, textarea { caret-color: var(--live-bright); }
   height: 0.5rem;
   border: 1.5px solid var(--live);
   border-radius: 50%;
-  background: var(--earth);
+  background: var(--neutral);
 }
 .about__expectations strong {
   font-family: var(--font-display);
@@ -1591,7 +1591,7 @@ input, textarea { caret-color: var(--live-bright); }
   font-weight: 700;
   letter-spacing: 0.025em;
   text-transform: uppercase;
-  color: #fff;
+  color: var(--ink);
   line-height: 1.25;
 }
 
