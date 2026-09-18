@@ -2247,8 +2247,9 @@ input, textarea { caret-color: var(--live-bright); }
     width: min(64%, 74rem);
   }
   .hero__title {
+    width: 100%;
     max-width: none;
-    font-size: clamp(3.8rem, 5vw, 5.9rem);
+    font-size: clamp(3.6rem, 4.6vw, 5.4rem);
     line-height: 0.91;
   }
   .hero__title span,
@@ -2274,6 +2275,13 @@ input, textarea { caret-color: var(--live-bright); }
   letter-spacing: -0.02em;
   text-transform: uppercase;
   color: var(--ink);
+}
+.page h2 {
+  margin: 2rem 0 0.65rem;
+  font-family: var(--font-display);
+  font-size: clamp(1.2rem, 2.5vw, 1.65rem);
+  line-height: 1.1;
+  letter-spacing: -0.02em;
 }
 .page p { max-width: 62ch; }
 .page a { color: var(--live-ink); text-decoration: underline; text-underline-offset: 3px; }
@@ -2568,4 +2576,57 @@ input, textarea { caret-color: var(--live-bright); }
     transform: none;
     transition: none;
   }
+}
+
+/* Final conversion and accessibility polish — existing LRM visual system retained. */
+.nav__panel {
+  max-height: calc(100dvh - var(--nav-h));
+  overflow-y: auto;
+  overscroll-behavior: contain;
+}
+body.menu-open { overflow: hidden; }
+#quote { scroll-margin-top: calc(var(--nav-h) + 1rem); }
+.form label > span {
+  color: rgba(244, 246, 248, 0.58);
+  font-weight: 400;
+  letter-spacing: 0;
+  text-transform: none;
+}
+.form__honeypot {
+  position: absolute !important;
+  width: 1px !important;
+  height: 1px !important;
+  overflow: hidden !important;
+  clip-path: inset(50%) !important;
+  white-space: nowrap !important;
+}
+.form__status {
+  display: grid;
+  gap: 0.25rem;
+  margin: 0.2rem 0 0.35rem;
+  padding: 0.9rem 1rem;
+  border-left: 3px solid var(--live-bright);
+  background: rgba(74, 168, 240, 0.1);
+  color: var(--on-dark);
+  font-size: 0.96rem;
+  line-height: 1.45;
+}
+.form__status[hidden] { display: none; }
+.form__status strong { color: #fff; }
+.form__status span { display: block; color: var(--on-dark-soft); }
+.form__status--success { border-left-color: #68d391; background: rgba(104, 211, 145, 0.09); }
+.form__status--error { border-left-color: #ffb65c; background: rgba(255, 182, 92, 0.09); }
+.form__status a { color: var(--live-bright); }
+.form .btn:disabled { cursor: wait; opacity: 0.68; }
+.form input:user-invalid,
+.form textarea:user-invalid,
+.form select:user-invalid { border-color: #ffb65c; }
+.circuit__copy p { text-wrap: pretty; }
+.section__lede,
+.hero__lede,
+.service-hero__lede,
+.about__lede { text-wrap: pretty; }
+@media (max-width: 23.75rem) {
+  .hero__title { font-size: clamp(2.2rem, 11vw, 3rem); }
+  .contact__mail { font-size: 0.86rem; overflow-wrap: anywhere; }
 }
