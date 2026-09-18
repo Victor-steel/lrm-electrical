@@ -143,7 +143,7 @@ const services = [
     image: "fault-finding",
     imageAlt: "LRM electrician investigating an external electrical fault at a home",
     imageFlag: "LRM fault-finding call-out",
-    imagePosition: "50% 68%",
+    imagePosition: "50% 80%",
     imageWidth: 1152,
     imageHeight: 1536,
     need: "Fault Finding & Repairs — electrical fault at home",
