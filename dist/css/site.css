@@ -1770,6 +1770,13 @@ input, textarea { caret-color: var(--live-bright); }
   pointer-events: none;
 }
 .contact__traces svg { width: 100%; height: 100%; }
+.contact__nodes .hero__node { stroke-width: 1.15; }
+.contact__nodes .hero__node--live { animation-name: contact-node-charge; }
+@keyframes contact-node-charge {
+  0%, 78%, 100% { fill: var(--earth); filter: none; transform: scale(1); }
+  84% { fill: var(--live-bright); filter: drop-shadow(0 0 3.5px rgba(74, 168, 240, 0.6)); transform: scale(1.25); }
+  90% { fill: var(--earth); filter: none; transform: scale(1); }
+}
 .contact__inner {
   position: relative;
   z-index: 1;
