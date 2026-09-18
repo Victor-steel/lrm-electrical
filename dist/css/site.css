@@ -1457,14 +1457,16 @@ input, textarea { caret-color: var(--live-bright); }
   min-width: 0;
 }
 .about.about--compact {
-  display: block;
-  max-width: 56rem;
-}
-.about.about--with-logo {
   display: grid;
-  gap: 1.75rem;
-  align-items: center;
-  max-width: 68rem;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 2rem;
+  max-width: none;
+}
+.about__support {
+  display: grid;
+  gap: 1.5rem;
+  align-content: end;
+  min-width: 0;
 }
 .about__logo {
   display: block;
@@ -1475,17 +1477,20 @@ input, textarea { caret-color: var(--live-bright); }
   justify-self: start;
 }
 @media (min-width: 48rem) {
-  .about.about--with-logo {
-    grid-template-columns: minmax(0, 1fr) clamp(11rem, 18vw, 15rem);
-    gap: clamp(3rem, 8vw, 7rem);
-  }
   .about__logo {
-    width: clamp(11rem, 18vw, 15rem);
-    justify-self: end;
+    width: clamp(9.5rem, 15vw, 12rem);
+    justify-self: center;
   }
 }
 .about--compact .about__copy {
   max-width: 48rem;
+}
+@media (min-width: 48rem) {
+  .about.about--compact {
+    grid-template-columns: minmax(0, 1.08fr) minmax(16rem, 0.92fr);
+    gap: clamp(2.5rem, 7vw, 7rem);
+    align-items: end;
+  }
 }
 .about__eyebrow {
   display: flex;
@@ -1526,6 +1531,47 @@ input, textarea { caret-color: var(--live-bright); }
   overflow-wrap: break-word;
 }
 .about__lede:last-of-type { margin-bottom: 0; }
+
+.about__actions {
+  margin-top: 1.35rem;
+}
+
+.about__proof {
+  position: relative;
+  min-width: 0;
+  padding: 1.15rem 0 1.25rem clamp(1.25rem, 2.4vw, 2rem);
+  border-top: 1px solid var(--hairline);
+  border-bottom: 1px solid var(--hairline);
+  border-left: 1.5px solid var(--live);
+}
+.about__proof::before {
+  content: "";
+  position: absolute;
+  top: 0.85rem;
+  left: -0.27rem;
+  width: 0.5rem;
+  height: 0.5rem;
+  border: 1.5px solid var(--live);
+  border-radius: 50%;
+  background: var(--neutral);
+}
+.about__proof-label {
+  margin: 0;
+  color: var(--live-ink);
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+}
+.about__proof .about__creed {
+  margin: 0.9rem 0 0;
+  padding: 0;
+  max-width: 24ch;
+}
+.about__proof .about__creed::before,
+.about__proof .about__creed::after {
+  display: none;
+}
 
 .about__creed {
   position: relative;
