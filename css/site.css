@@ -1459,37 +1459,30 @@ input, textarea { caret-color: var(--live-bright); }
 .about.about--compact {
   display: grid;
   grid-template-columns: minmax(0, 1fr);
-  gap: 2rem;
-  max-width: none;
-}
-.about__support {
-  display: grid;
   gap: 1.5rem;
-  align-content: end;
-  min-width: 0;
+  align-items: center;
+  max-width: 64rem;
 }
 .about__logo {
   display: block;
-  width: clamp(8rem, 34vw, 11rem);
+  width: clamp(8.25rem, 30vw, 10.5rem);
   height: auto;
   border: 1px solid var(--hairline);
   border-radius: 50%;
-  justify-self: start;
-}
-@media (min-width: 48rem) {
-  .about__logo {
-    width: clamp(9.5rem, 15vw, 12rem);
-    justify-self: center;
-  }
+  justify-self: center;
 }
 .about--compact .about__copy {
   max-width: 48rem;
 }
 @media (min-width: 48rem) {
   .about.about--compact {
-    grid-template-columns: minmax(0, 1.08fr) minmax(16rem, 0.92fr);
-    gap: clamp(2.5rem, 7vw, 7rem);
-    align-items: end;
+    grid-template-columns: clamp(10.5rem, 18vw, 13.5rem) minmax(0, 1fr);
+    gap: clamp(2.5rem, 6vw, 5rem);
+  }
+  .about__logo {
+    width: 100%;
+    max-width: 13.5rem;
+    justify-self: start;
   }
 }
 .about__eyebrow {
