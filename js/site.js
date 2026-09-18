@@ -103,7 +103,7 @@
       ...(read("email") ? ["Email: " + read("email")] : []),
       "", "What I need:", read("need")
     ];
-    return "mailto:Info@lrm-electrcial-solutions.co.uk?subject=" + encodeURIComponent("Quote request — " + name) + "&body=" + encodeURIComponent(lines.join("\n"));
+    return "mailto:info@lrm-electrical-solutions.co.uk?subject=" + encodeURIComponent("Quote request — " + name) + "&body=" + encodeURIComponent(lines.join("\n"));
   };
 
   form.addEventListener("submit", async (event) => {
@@ -119,7 +119,7 @@
     if (submitLabel) submitLabel.textContent = "Sending…";
 
     try {
-      const response = await fetch("https://formsubmit.co/ajax/Info@lrm-electrcial-solutions.co.uk", {
+      const response = await fetch("https://formsubmit.co/ajax/info@lrm-electrical-solutions.co.uk", {
         method: "POST",
         headers: { "Content-Type": "application/json", Accept: "application/json" },
         body: JSON.stringify({

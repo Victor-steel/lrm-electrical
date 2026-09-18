@@ -195,7 +195,7 @@ const esc = (value) => String(value)
   .replaceAll(">", "&gt;")
   .replaceAll('"', "&quot;");
 
-const formMarkup = (service) => `<form class="form reveal" id="quote" data-enquiry="quote" data-default-need="${esc(service.need)}" action="mailto:Info@lrm-electrcial-solutions.co.uk" method="post">
+const formMarkup = (service) => `<form class="form reveal" id="quote" data-enquiry="quote" data-default-need="${esc(service.need)}" action="mailto:info@lrm-electrical-solutions.co.uk" method="post">
           <h2>Request a free quote</h2>
           <p class="form__lede">This enquiry is set to ${esc(service.title)}. Add your contact details, location and a short description so Lewis can understand the job and reply directly.</p>
           <p class="form__selection" id="quote-selection" aria-live="polite" hidden></p>
@@ -228,7 +228,7 @@ const page = (service) => {
           "@id": "https://lrm-electrical-solutions.co.uk/#business",
           name: "LRM Electrical Solutions",
           telephone: "+447526371410",
-          email: "Info@lrm-electrcial-solutions.co.uk"
+          email: "info@lrm-electrical-solutions.co.uk"
         }
       },
       {
@@ -304,8 +304,8 @@ const page = (service) => {
         ${formMarkup(service)}
       </div></section>
   </main>
-  <footer class="footer"><div class="wrap"><div class="footer__grid"><div><div class="footer__brand"><img src="./assets/logo-512.png" alt="" width="30" height="30" />LRM Electrical Solutions</div><p>Domestic electrical work across Carlisle, Cumbria and South West Scotland. Clear advice, careful workmanship and free quotes directly from Lewis.</p></div><div><h2>Contact</h2><ul><li><a href="tel:+447526371410">07526 371410</a></li><li><a href="mailto:Info@lrm-electrcial-solutions.co.uk">Info@lrm-electrcial-solutions.co.uk</a></li><li><a href="https://wa.me/447526371410">WhatsApp Lewis</a></li></ul></div><div><h2>Explore</h2><ul><li><a href="./index.html#services">All domestic services</a></li><li><a href="./index.html#about">About Lewis</a></li><li><a href="./index.html#contact">Get a free quote</a></li></ul></div></div><div class="footer__bottom"><span>© LRM Electrical Solutions. Lewis Mitchinson.</span><a href="./privacy.html">Privacy</a></div></div></footer>
-  <script src="./js/site.js?v=6"></script>
+  <footer class="footer"><div class="wrap"><div class="footer__grid"><div><div class="footer__brand"><img src="./assets/logo-512.png" alt="" width="30" height="30" />LRM Electrical Solutions</div><p>Domestic electrical work across Carlisle, Cumbria and South West Scotland. Clear advice, careful workmanship and free quotes directly from Lewis.</p></div><div><h2>Contact</h2><ul><li><a href="tel:+447526371410">07526 371410</a></li><li><a href="mailto:info@lrm-electrical-solutions.co.uk">info@lrm-electrical-solutions.co.uk</a></li><li><a href="https://wa.me/447526371410">WhatsApp Lewis</a></li></ul></div><div><h2>Explore</h2><ul><li><a href="./index.html#services">All domestic services</a></li><li><a href="./index.html#about">About Lewis</a></li><li><a href="./index.html#contact">Get a free quote</a></li></ul></div></div><div class="footer__bottom"><span>© LRM Electrical Solutions. Lewis Mitchinson.</span><a href="./privacy.html">Privacy</a></div></div></footer>
+  <script src="./js/site.js?v=7"></script>
 </body>
 </html>`;
 };

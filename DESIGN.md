@@ -16,7 +16,7 @@ Independent domestic electrician in Carlisle. The page’s job is to get a call 
 | Business | LRM Electrical Solutions |
 | Owner | Lewis Mitchinson |
 | Phone | 07526 371410 (`tel:+447526371410`) |
-| Email | Info@lrm-electrcial-solutions.co.uk (supplied spelling — keep in mailto) |
+| Email | info@lrm-electrical-solutions.co.uk |
 | Tagline | Power. Precision. Professional. |
 | Base | Carlisle |
 | Area | Carlisle, Cumbria and South West Scotland |
@@ -27,7 +27,7 @@ Independent domestic electrician in Carlisle. The page’s job is to get a call 
 | Free quotes | Yes |
 | Services | Domestic Electrical; Rewires; Consumer Unit Upgrades; Inspection & Testing; EV Charger Installation; Fault Finding & Repairs; Smoke & Heat Alarms |
 
-Visible brand copy spells **Electrical** correctly. The email domain stays as supplied (`electrcial`) until Lewis confirms a live mailbox.
+Visible brand copy and the confirmed email domain spell **Electrical** correctly.
 
 ## Tokens (sampled from the badge)
 
@@ -70,9 +70,9 @@ Service detail pages reuse the same earth-black, cool-paper and live-blue system
 
 On small screens a fixed dock keeps **Call Lewis** and **Get a quote** in the thumb zone. Nav keeps a Call control. No separate services URL.
 
-Placeholder-heavy work, reviews and portrait sections stay out of the homepage until Lewis supplies real photos and verified customer feedback. Canonical / sitemap use the confirmed website domain `lrm-electrical-solutions.co.uk`; the supplied mailbox spelling remains separate in mailto links.
+Placeholder-heavy work, reviews and portrait sections stay out of the homepage until Lewis supplies real photos and verified customer feedback. Canonical, sitemap and email links use the confirmed domain `lrm-electrical-solutions.co.uk`.
 
-No people stock. No invented Google reviews, certificates, insurance, or accreditation logos. Work images are stand-ins until Lewis supplies his own. Locked contacts stay exact, including the supplied email spelling `electrcial`.
+No people stock. No invented Google reviews, certificates, insurance, or accreditation logos. Work images are stand-ins until Lewis supplies his own. Locked contacts stay exact, including the confirmed email address.
 
 ## Do / don’t
 

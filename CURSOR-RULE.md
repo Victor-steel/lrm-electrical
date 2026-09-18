@@ -19,7 +19,7 @@ When editing anything under `mocks/lrm-electrical/`:
 - Business: LRM Electrical Solutions
 - Owner: Lewis Mitchinson
 - Phone: 07526 371410 / `tel:+447526371410`
-- Email: Info@lrm-electrcial-solutions.co.uk (keep this spelling in mailto)
+- Email: info@lrm-electrical-solutions.co.uk (confirmed; keep exact in mailto)
 - Tagline: Power. Precision. Professional.
 - Area: Carlisle — Carlisle, Cumbria and South West Scotland
 - WhatsApp: `https://wa.me/447526371410`
