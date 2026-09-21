@@ -195,11 +195,15 @@ const esc = (value) => String(value)
   .replaceAll(">", "&gt;")
   .replaceAll('"', "&quot;");
 
-const formMarkup = (service) => `<form class="form reveal" id="quote" data-enquiry="quote" data-default-need="${esc(service.need)}" action="mailto:info@lrm-electrical-solutions.co.uk" method="post">
+const formMarkup = (service) => `<form class="form reveal" id="quote" data-enquiry="quote" data-default-need="${esc(service.need)}" action="https://formsubmit.co/info@lrm-electrical-solutions.co.uk" method="post">
           <h2>Request a free quote</h2>
           <p class="form__lede">This enquiry is set to ${esc(service.title)}. Add your contact details, location and a short description so Lewis can understand the job and reply directly.</p>
           <p class="form__selection" id="quote-selection" aria-live="polite" hidden></p>
           <p class="form__prompt" id="quote-guidance"><strong>Useful details:</strong> ${esc(service.send.join(" · "))}.</p>
+          <input type="hidden" name="_subject" value="LRM website quote request — ${esc(service.title)}" />
+          <input type="hidden" name="_template" value="table" />
+          <input type="hidden" name="_captcha" value="false" />
+          <input type="hidden" name="_next" value="https://lrm-electrical-solutions.co.uk/?enquiry=sent#quote" />
           <label class="form__honeypot" aria-hidden="true">Website<input type="text" name="website" tabindex="-1" autocomplete="off" /></label>
           <label for="q-name">Name<input type="text" name="name" id="q-name" autocomplete="name" required /></label>
           <label for="q-phone">Phone<input type="tel" name="phone" id="q-phone" autocomplete="tel" inputmode="tel" required /></label>

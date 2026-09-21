@@ -516,10 +516,14 @@
             <a class="btn btn--ghost" href="https://wa.me/447526371410">WhatsApp</a>
           </div>
         </div>
-        <form class="form reveal" id="quote" data-enquiry="quote" action="mailto:info@lrm-electrical-solutions.co.uk" method="post">
+        <form class="form reveal" id="quote" data-enquiry="quote" action="https://formsubmit.co/info@lrm-electrical-solutions.co.uk" method="post">
           <h2>Request a free quote</h2>
           <p class="form__lede" id="quote-guidance">Share a few details below. Lewis will receive the enquiry directly and come back to you about the next step.</p>
           <p class="form__selection" id="quote-selection" aria-live="polite" hidden></p>
+          <input type="hidden" name="_subject" value="LRM website quote request" />
+          <input type="hidden" name="_template" value="table" />
+          <input type="hidden" name="_captcha" value="false" />
+          <input type="hidden" name="_next" value="https://lrm-electrical-solutions.co.uk/?enquiry=sent#quote" />
           <label class="form__honeypot" aria-hidden="true">Website<input type="text" name="website" tabindex="-1" autocomplete="off" /></label>
           <div class="form__fields">
             <label for="q-name">Name

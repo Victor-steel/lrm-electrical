@@ -96,19 +96,11 @@
     status.hidden = false;
     status.focus({ preventScroll: true });
   };
-  const fallbackEmail = () => {
-    const name = read("name");
-    const lines = [
-      "Quote request from the LRM website", "",
-      "Name: " + name,
-      "Phone: " + read("phone"),
-      "Area / postcode: " + read("area"),
-      ...(read("service") ? ["Service: " + read("service")] : []),
-      ...(read("email") ? ["Email: " + read("email")] : []),
-      "", "What I need:", read("need")
-    ];
-    return "mailto:info@lrm-electrical-solutions.co.uk?subject=" + encodeURIComponent("Quote request — " + name) + "&body=" + encodeURIComponent(lines.join("\n"));
-  };
+
+  if (new URLSearchParams(window.location.search).get("enquiry") === "sent") {
+    setStatus("success", "<strong>Quote request sent.</strong><span>Thanks — Lewis has received your details and will reply directly.</span>");
+    window.history.replaceState({}, "", window.location.pathname + window.location.hash);
+  }
 
   form.addEventListener("submit", async (event) => {
     event.preventDefault();
@@ -123,7 +115,9 @@
     if (submitLabel) submitLabel.textContent = "Sending…";
 
     try {
-      const response = await fetch("https://formsubmit.co/ajax/info@lrm-electrical-solutions.co.uk", {
+      let response;
+      try {
+        response = await fetch("https://formsubmit.co/ajax/info@lrm-electrical-solutions.co.uk", {
         method: "POST",
         headers: { "Content-Type": "application/json", Accept: "application/json" },
         body: JSON.stringify({
@@ -139,18 +133,26 @@
           _template: "table",
           _captcha: "false"
         })
-      });
+        });
+      } catch (networkError) {
+        // Keep the form usable if the AJAX request is blocked: submit it directly
+        // to FormSubmit using the form action instead of opening an email app.
+        form.submit();
+        return;
+      }
       const result = await response.json().catch(() => null);
       const success = result && (result.success === true || result.success === "true");
       const awaitingActivation = /activat|confirm your email/i.test(result?.message || "");
-      if (!response.ok || !success || awaitingActivation) throw new Error("Submission failed");
+      if (!response.ok || !success || awaitingActivation) {
+        setStatus("error", '<strong>That did not send.</strong><span>Please call <a href="tel:+447526371410">07526 371410</a> or <a href="https://wa.me/447526371410">WhatsApp Lewis</a> while email delivery is restored.</span>');
+        return;
+      }
 
       setStatus("success", "<strong>Quote request sent.</strong><span>Thanks — Lewis has received your details and will reply directly.</span>");
       form.reset();
       if (defaultNeed && needField) needField.value = defaultNeed;
     } catch (error) {
-      const emailHref = fallbackEmail();
-      setStatus("error", '<strong>That did not send.</strong><span>Your details are still here. Try again, <a href="' + emailHref + '">send them by email</a>, call <a href="tel:+447526371410">07526 371410</a> or <a href="https://wa.me/447526371410">WhatsApp Lewis</a>.</span>');
+      setStatus("error", '<strong>That did not send.</strong><span>Your details are still here. Try again, call <a href="tel:+447526371410">07526 371410</a> or <a href="https://wa.me/447526371410">WhatsApp Lewis</a>.</span>');
     } finally {
       if (submit) submit.disabled = false;
       if (submitLabel) submitLabel.textContent = "Send quote request";
