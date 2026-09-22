@@ -123,22 +123,24 @@
     if (submitLabel) submitLabel.textContent = "Sending…";
 
     try {
+      const customerEmail = read("email");
+      const payload = {
+        name: read("name"),
+        phone: read("phone"),
+        email: customerEmail,
+        area: read("area"),
+        service: read("service") || defaultNeed?.split(" — ")[0] || "Not specified",
+        message: read("need"),
+        _subject: "New LRM quote request — " + read("name"),
+        _template: "basic",
+        _captcha: "false"
+      };
+      if (customerEmail) payload._replyto = customerEmail;
+
       const response = await fetch("https://formsubmit.co/ajax/info@lrm-electrical-solutions.co.uk", {
         method: "POST",
         headers: { "Content-Type": "application/json", Accept: "application/json" },
-        body: JSON.stringify({
-          name: read("name"),
-          phone: read("phone"),
-          email: read("email") || "Not supplied",
-          area_or_postcode: read("area"),
-          service: read("service") || defaultNeed?.split(" — ")[0] || "Not specified",
-          job_details: read("need"),
-          source_page: window.location.href,
-          referral_source: document.referrer || "Direct or unavailable",
-          _subject: "LRM website quote request — " + read("name"),
-          _template: "table",
-          _captcha: "false"
-        })
+        body: JSON.stringify(payload)
       });
       const result = await response.json().catch(() => null);
       const success = result && (result.success === true || result.success === "true");
