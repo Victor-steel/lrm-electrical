@@ -195,17 +195,21 @@ const esc = (value) => String(value)
   .replaceAll(">", "&gt;")
   .replaceAll('"', "&quot;");
 
-const formMarkup = (service) => `<form class="form reveal" id="quote" data-enquiry="quote" data-default-need="${esc(service.need)}" action="mailto:info@lrm-electrical-solutions.co.uk" method="post">
+const formMarkup = (service) => `<form class="form reveal" id="quote" data-enquiry="quote" data-default-need="${esc(service.need)}" action="https://formsubmit.co/info@lrm-electrical-solutions.co.uk" method="post">
           <h2>Request a free quote</h2>
           <p class="form__lede">This enquiry is set to ${esc(service.title)}. Add your contact details, location and a short description so Lewis can understand the job and reply directly.</p>
           <p class="form__selection" id="quote-selection" aria-live="polite" hidden></p>
           <p class="form__prompt" id="quote-guidance"><strong>Useful details:</strong> ${esc(service.send.join(" · "))}.</p>
+          <input type="hidden" name="_subject" value="LRM website quote request — ${esc(service.title)}" />
+          <input type="hidden" name="_template" value="basic" />
+          <input type="hidden" name="_captcha" value="false" />
+          <input type="hidden" name="_next" value="https://lrm-electrical-solutions.co.uk/?enquiry=sent#quote" />
           <label class="form__honeypot" aria-hidden="true">Website<input type="text" name="website" tabindex="-1" autocomplete="off" /></label>
           <label for="q-name">Name<input type="text" name="name" id="q-name" autocomplete="name" required /></label>
           <label for="q-phone">Phone<input type="tel" name="phone" id="q-phone" autocomplete="tel" inputmode="tel" required /></label>
           <label for="q-area">Area or postcode<input type="text" name="area" id="q-area" autocomplete="postal-code" required placeholder="Example: Carlisle or CA3" /></label>
           <label for="q-email">Email <span>(optional)</span><input type="email" name="email" id="q-email" autocomplete="email" inputmode="email" /></label>
-          <label for="q-need">What do you need?<textarea name="need" id="q-need" required aria-describedby="quote-guidance" placeholder="Tell Lewis what you want changed, what is happening now and anything useful about the property…"></textarea></label>
+          <label for="q-need">What do you need?<textarea name="message" id="q-need" required aria-describedby="quote-guidance" placeholder="Tell Lewis what you want changed, what is happening now and anything useful about the property…"></textarea></label>
           <div class="form__status" id="quote-status" aria-live="polite" tabindex="-1" hidden></div>
           <button class="btn btn--primary" type="submit"><span>Send quote request</span></button>
           <p class="form__alternate">Want to share photos? <a href="https://wa.me/447526371410">Message Lewis on WhatsApp</a>.</p>
@@ -310,7 +314,7 @@ const page = (service) => {
     <span>WhatsApp Lewis</span>
   </a>
 
-  <script src="./js/site.js?v=9"></script>
+  <script src="./js/site.js?v=10"></script>
 </body>
 </html>`;
 };
