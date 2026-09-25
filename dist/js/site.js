@@ -88,6 +88,7 @@
   const status = document.getElementById("quote-status");
   const submit = form.querySelector('button[type="submit"]');
   const submitLabel = submit?.querySelector("span");
+  const submitLabelText = submitLabel?.textContent || "Send quote request";
   const read = (name) => String(new FormData(form).get(name) || "").trim();
   const setStatus = (kind, html) => {
     if (!status) return;
@@ -157,7 +158,7 @@
       setStatus("error", '<strong>That did not send.</strong><span>Your details are still here. Try again, call <a href="tel:+447526371410">07526 371410</a> or <a href="https://wa.me/447526371410">WhatsApp Lewis</a>.</span>');
     } finally {
       if (submit) submit.disabled = false;
-      if (submitLabel) submitLabel.textContent = "Send quote request";
+      if (submitLabel) submitLabel.textContent = submitLabelText;
     }
   });
 })();
