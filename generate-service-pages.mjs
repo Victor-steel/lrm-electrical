@@ -267,7 +267,8 @@ const page = (service) => {
   <meta property="og:image:alt" content="LRM Electrical Solutions" />
   <meta name="twitter:card" content="summary" />
   <meta name="theme-color" content="#07080A" />
-  <link rel="icon" type="image/png" href="./assets/favicon.png" />
+  <link rel="icon" type="image/png" sizes="256x256" href="/assets/favicon.png?v=2" />
+  <link rel="shortcut icon" href="/favicon.ico?v=2" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&amp;family=Outfit:wght@600;700;800&amp;family=Source+Sans+3:ital,wght@0,400;0,600;0,700;1,400&amp;display=swap" rel="stylesheet" />
