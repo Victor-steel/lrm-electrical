@@ -272,7 +272,7 @@ const page = (service) => {
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&amp;family=Outfit:wght@600;700;800&amp;family=Source+Sans+3:ital,wght@0,400;0,600;0,700;1,400&amp;display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="./css/site.css?v=42" />
+  <link rel="stylesheet" href="./css/site.css?v=53" />
   <script type="application/ld+json">${JSON.stringify(schema)}</script>
   <noscript><style>.reveal{opacity:1;transform:none}</style></noscript>
 </head>
@@ -285,12 +285,12 @@ const page = (service) => {
     <div class="nav__actions"><a class="nav__call" href="tel:+447526371410"><span class="nav__call-short">Call</span><span class="nav__call-num">07526 371410</span></a><a class="btn btn--primary btn--nav" href="#quote"><span class="btn__short">Free quote</span><span class="btn__full">Get a free quote</span></a><button class="nav__toggle" type="button" aria-expanded="false" aria-controls="nav-panel"><span class="visually-hidden">Menu</span><svg width="18" height="12" viewBox="0 0 18 12" aria-hidden="true"><path d="M0 1h18M0 6h18M0 11h18" stroke="currentColor" stroke-width="1.6"/></svg></button></div>
     <nav class="nav__panel" id="nav-panel" hidden aria-label="Mobile"><a href="./index.html#services">All services</a><a href="./index.html#about">About Lewis</a><a href="./index.html#contact">Contact</a><a href="#quote">Get a free quote</a><a href="tel:+447526371410">Call 07526 371410</a><a href="https://wa.me/447526371410">WhatsApp Lewis</a></nav>
   </header>
-  <nav class="dock" aria-label="Quick contact"><a class="dock__call" href="tel:+447526371410">Call Lewis</a><a class="dock__quote" href="#quote">Get a free quote</a></nav>
+  <nav class="dock" aria-label="Quick contact"><a class="dock__call" href="tel:+447526371410">Call</a><a class="dock__wa" href="https://wa.me/447526371410" target="_blank" rel="noopener noreferrer">WhatsApp</a><a class="dock__quote" href="#quote">Free quote</a></nav>
 
   <main id="main">
     <section class="service-hero">
       <figure class="service-hero__media"><img src="./assets/${service.image}.jpg" srcset="./assets/${service.image}-768.jpg 768w, ./assets/${service.image}.jpg ${service.imageWidth ?? 1536}w" sizes="(min-width: 48rem) 40vw, 100vw" alt="${esc(service.imageAlt)}" width="${service.imageWidth ?? 1536}" height="${service.imageHeight ?? 1024}" style="object-position: ${service.imagePosition ?? "50% 50%"};" fetchpriority="high" /><figcaption class="shot__flag">${esc(service.imageFlag)}</figcaption></figure>
-      <div class="service-hero__content"><a class="service-breadcrumb" href="./index.html#services"><span aria-hidden="true">←</span> All domestic services</a><p class="service-hero__eyebrow">${esc(service.eyebrow)}</p><h1>${esc(service.title)}</h1><p class="service-hero__lede">${esc(service.description)}</p><div class="cta-row"><a class="btn btn--primary" href="#quote">Get a free quote</a><a class="btn btn--ghost" href="tel:+447526371410">Call Lewis</a></div><p class="service-hero__contact-line">Want to send a photo first? <a href="https://wa.me/447526371410">WhatsApp Lewis <span aria-hidden="true">→</span></a></p></div>
+      <div class="service-hero__content"><a class="service-breadcrumb" href="./index.html#services"><span aria-hidden="true">←</span> All domestic services</a><p class="service-hero__eyebrow">${esc(service.eyebrow)}</p><h1>${esc(service.title)}</h1><p class="service-hero__lede">${esc(service.description)}</p><div class="cta-row"><a class="btn btn--primary" href="#quote">Get a free quote</a><a class="btn btn--ghost" href="tel:+447526371410">Call 07526 371410</a></div><p class="service-hero__contact-line">Want to send a photo first? <a href="https://wa.me/447526371410" target="_blank" rel="noopener noreferrer">WhatsApp Lewis <span aria-hidden="true">→</span></a></p></div>
     </section>
 
     <section class="service-proof" aria-label="Why choose LRM"><div class="service-proof__grid"><span>Fully qualified</span><span>Free quote before work starts</span><span>Lewis handles your job directly</span></div></section>
@@ -305,7 +305,7 @@ const page = (service) => {
 
     <section class="service-detail" aria-labelledby="questions-title"><div class="wrap"><div class="section__head reveal"><p class="service-hero__eyebrow">Before you enquire</p><h2 class="section__title" id="questions-title">Common questions</h2></div><div class="faqs reveal">${faqMarkup}</div></div></section>
 
-    <section class="service-quote" id="contact"><div class="wrap service-quote__grid"><div class="service-quote__copy reveal"><p class="service-hero__eyebrow">Free, no-obligation quote</p><h2>Talk to Lewis about ${esc(service.title)}</h2><p>Share the property location and a short description of the job. Lewis will reply directly, explain the next step and provide a quote before work starts.</p><div class="divider" aria-hidden="true"><span class="divider__line"></span><span class="divider__node"></span><span class="divider__line"></span></div><a class="contact__phone" href="tel:+447526371410">07526 371410</a><div class="cta-row"><a class="btn btn--ghost" href="tel:+447526371410">Call Lewis</a><a class="btn btn--ghost" href="https://wa.me/447526371410">WhatsApp Lewis</a></div></div>
+    <section class="service-quote" id="contact"><div class="wrap service-quote__grid"><div class="service-quote__copy reveal"><p class="service-hero__eyebrow">Free, no-obligation quote</p><h2>Talk to Lewis about ${esc(service.title)}</h2><p>Share the property location and a short description of the job. Lewis will reply directly, explain the next step and provide a quote before work starts.</p><div class="divider" aria-hidden="true"><span class="divider__line"></span><span class="divider__node"></span><span class="divider__line"></span></div><a class="contact__phone" href="tel:+447526371410">07526 371410</a><div class="cta-row"><a class="btn btn--ghost" href="tel:+447526371410">Call 07526 371410</a><a class="btn btn--ghost" href="https://wa.me/447526371410" target="_blank" rel="noopener noreferrer">WhatsApp Lewis</a></div></div>
         ${formMarkup(service)}
       </div></section>
   </main>

@@ -28,7 +28,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&amp;family=Outfit:wght@600;700;800&amp;family=Source+Sans+3:ital,wght@0,400;0,600;0,700;1,400&amp;display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="./css/site.css?v=51" />
+  <link rel="stylesheet" href="./css/site.css?v=53" />
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -160,8 +160,9 @@
   </header>
 
   <nav class="dock" aria-label="Quick contact">
-    <a class="dock__call" href="tel:+447526371410">Call Lewis</a>
-    <a class="dock__quote" href="#quote">Get a free quote</a>
+    <a class="dock__call" href="tel:+447526371410">Call</a>
+    <a class="dock__wa" href="https://wa.me/447526371410" target="_blank" rel="noopener noreferrer">WhatsApp</a>
+    <a class="dock__quote" href="#quote">Free quote</a>
   </nav>
 
   <main id="main">
@@ -217,7 +218,7 @@
           <a class="btn btn--primary" href="#quote">Get a free quote</a>
           <a class="btn btn--ghost" href="tel:+447526371410">Call 07526 371410</a>
         </div>
-        <p class="hero__contact-line">Prefer to send a photo? <a href="https://wa.me/447526371410">WhatsApp Lewis <span aria-hidden="true">→</span></a></p>
+        <p class="hero__contact-line">Prefer to send a photo? <a href="https://wa.me/447526371410" target="_blank" rel="noopener noreferrer">WhatsApp Lewis <span aria-hidden="true">→</span></a></p>
       </div>
     </section>
 
@@ -433,6 +434,75 @@
         </div>
       </section>
 
+      <!--
+        GOOGLE REVIEWS SECTION (hidden until confirmed profile URL & verified reviews are supplied)
+        To enable profile-link-only mode:
+          1. Remove the `hidden` attribute on <section class="section reviews" id="reviews" ...>
+          2. Replace href="" on .reviews__link with the confirmed Carlisle Google Business Profile URL.
+          3. Keep the .reviews__list block commented out until excerpts are approved.
+        To enable review quotes (up to 3):
+          1. Uncomment <div class="reviews__list"> below.
+          2. Paste exact approved quote text, public display name, and date into each <figure class="review">.
+          3. Remove unused <figure class="review"> blocks if fewer than 3 are approved.
+        Optional customer link:
+          Uncomment the "Leave a Google review" link in .reviews__actions if a direct review link is supplied.
+      -->
+      <section class="section reviews" id="reviews" aria-labelledby="reviews-title" hidden>
+        <div class="wrap">
+          <div class="reviews__head">
+            <div class="section__head">
+              <h2 class="section__title" id="reviews-title">What customers say</h2>
+              <div class="divider reviews__divider" aria-hidden="true">
+                <span class="divider__line"></span>
+                <span class="divider__node"></span>
+                <span class="divider__line"></span>
+              </div>
+            </div>
+            <div class="reviews__actions">
+              <a class="reviews__link" href="" target="_blank" rel="noopener noreferrer">Read our Google reviews <span aria-hidden="true">→</span></a>
+              <!-- Optional: uncomment only when a direct "Leave a Google review" URL is supplied
+              <a class="reviews__link reviews__link--secondary" href="" target="_blank" rel="noopener noreferrer">Leave a Google review <span aria-hidden="true">→</span></a>
+              -->
+            </div>
+          </div>
+
+          <!-- Approved Google review excerpts (max 3): uncomment and populate with verified text only -->
+          <!--
+          <div class="reviews__list">
+            <figure class="review">
+              <blockquote class="review__quote">
+                <p></p>
+              </blockquote>
+              <figcaption class="review__meta">
+                <cite class="review__author"></cite>
+                <span class="review__date">Google review · Month YYYY</span>
+              </figcaption>
+            </figure>
+
+            <figure class="review">
+              <blockquote class="review__quote">
+                <p></p>
+              </blockquote>
+              <figcaption class="review__meta">
+                <cite class="review__author"></cite>
+                <span class="review__date">Google review · Month YYYY</span>
+              </figcaption>
+            </figure>
+
+            <figure class="review">
+              <blockquote class="review__quote">
+                <p></p>
+              </blockquote>
+              <figcaption class="review__meta">
+                <cite class="review__author"></cite>
+                <span class="review__date">Google review · Month YYYY</span>
+              </figcaption>
+            </figure>
+          </div>
+          -->
+        </div>
+      </section>
+
       <section class="section" id="about">
         <div class="wrap">
           <div class="about about--compact reveal">
@@ -514,7 +584,7 @@
           <a class="contact__mail" href="mailto:info@lrm-electrical-solutions.co.uk">info@lrm-electrical-solutions.co.uk</a>
           <div class="cta-row">
             <a class="btn btn--ghost" href="tel:+447526371410">Call 07526 371410</a>
-            <a class="btn btn--ghost" href="https://wa.me/447526371410">WhatsApp</a>
+            <a class="btn btn--ghost" href="https://wa.me/447526371410" target="_blank" rel="noopener noreferrer">WhatsApp Lewis</a>
           </div>
         </div>
         <form class="form reveal" id="quote" data-enquiry="quote" action="https://formsubmit.co/info@lrm-electrical-solutions.co.uk" method="post">
